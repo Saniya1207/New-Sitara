@@ -48,6 +48,11 @@ async function mergeLocalMedia(menuData) {
         localMap.set(item.id, item);
       }
     }
+    if (!Array.isArray(menuData.bulkOrders) || menuData.bulkOrders.length === 0) {
+      if (Array.isArray(local?.bulkOrders)) {
+        menuData.bulkOrders = local.bulkOrders;
+      }
+    }
     const remoteCatMap = new Map((menuData?.categories || []).map((c) => [c.id, c]));
     for (const localCat of local?.categories || []) {
       const remoteCat = remoteCatMap.get(localCat.id);
@@ -104,6 +109,10 @@ export async function loadMenuData(onUpdate) {
   };
 
   if (cached && Array.isArray(cached.categories)) {
+    if (!Array.isArray(cached.bulkOrders) || cached.bulkOrders.length === 0) {
+      await mergeLocalMedia(cached);
+      writeCache(cached);
+    }
     if (!sessionStorage.getItem(SESSION_FETCHED_KEY)) {
       refreshInBackground();
     }

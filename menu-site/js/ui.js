@@ -141,6 +141,7 @@ export async function initAppChrome(options = {}) {
     { id: 'home', href: './index.html', labelKey: 'nav.home', fallback: 'Home', icon: '🏠' },
     { id: 'menu', href: './menu.html', labelKey: 'nav.menu', fallback: 'Menu', icon: '📖' },
     ...(CONFIG.ORDER_LIST ? [{ id: 'order-list', href: './order-list.html', labelKey: 'nav.orderList', fallback: 'My Order List', icon: '🛒' }] : []),
+    { id: 'bulk-orders', href: './bulk-orders.html', labelKey: 'nav.bulkOrders', fallback: 'Bulk Orders (Per Kg)', icon: '🍲' },
     { id: 'language', href: './language.html', labelKey: 'nav.language', fallback: 'Language', icon: '🌐' },
     { id: 'about', href: './about.html', labelKey: 'nav.about', fallback: 'About Us', icon: '⭐' },
     { id: 'contact', href: './contact.html', labelKey: 'nav.contact', fallback: 'Contact Us', icon: '📞' },

@@ -183,7 +183,11 @@ const DISH_HI_MAP = {
   'Kanda Bhajiya': 'कांदा भजिया',
   'Batata Bhajiya': 'बटाटा भजिया',
   'Bread Cutlet': 'ब्रेड कटलेट',
-  'Mutton Biryani': 'मटन बिरयानी'
+  'Mutton Biryani': 'मटन बिरयानी',
+  'Mutton Dum Biryani': 'मटन दम बिरयानी',
+  'Zam Zam Pulav': 'ज़म ज़म पुलाव',
+  'Chicken Pulav': 'चिकन पुलाव',
+  'Veg Biryani': 'वेज बिरयानी'
 };
 
 export function getDishName(itemOrName) {

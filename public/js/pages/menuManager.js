@@ -312,6 +312,128 @@ export async function renderMenuManagerPage(root) {
     nameIn.focus();
   }
 
+  function openBulkItemModal(existing = null, idx = -1) {
+    const nameIn = el('input', { type: 'text', className: 'input', value: existing?.name || '', required: true });
+    const typeSel = el(
+      'select',
+      { className: 'select' },
+      [
+        el('option', { value: 'nonveg', selected: (existing?.type || 'nonveg') === 'nonveg' }, 'Non-Veg'),
+        el('option', { value: 'veg', selected: existing?.type === 'veg' }, 'Veg'),
+        el('option', { value: 'egg', selected: existing?.type === 'egg' }, 'Egg'),
+      ]
+    );
+    const priceIn = el('input', {
+      type: 'number',
+      className: 'input',
+      min: '0',
+      step: '1',
+      value: existing?.pricePerKg !== null && existing?.pricePerKg !== undefined ? String(existing.pricePerKg) : '',
+      placeholder: 'e.g. 700',
+    });
+    const photoIn = el('input', { type: 'text', className: 'input', value: existing?.photoUrl || '', placeholder: 'Upload below or paste image URL' });
+    const photoPreview = el('img', {
+      src: existing?.photoUrl || '',
+      alt: 'Bulk dish preview',
+      style: `width:64px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line-soft);${existing?.photoUrl ? '' : 'display:none;'}`,
+    });
+    const photoFileIn = el('input', {
+      type: 'file',
+      accept: 'image/*',
+      style: 'display:none;',
+      onChange: async (e) => {
+        const file = e.target.files?.[0];
+        if (!file) return;
+        try {
+          const dataUrl = await compressImageFile(file);
+          photoIn.value = dataUrl;
+          photoPreview.src = dataUrl;
+          photoPreview.style.display = 'block';
+          showToast('Image ready — click Save', 'success');
+        } catch (err) {
+          handleError(err, 'Could not process image');
+        } finally {
+          photoFileIn.value = '';
+        }
+      },
+    });
+    const uploadPhotoBtn = el('button', { type: 'button', className: 'btn btn-sm btn-secondary', onClick: () => photoFileIn.click() }, 'Upload Image');
+    const clearPhotoBtn = el('button', {
+      type: 'button',
+      className: 'btn btn-sm btn-secondary',
+      onClick: () => {
+        photoIn.value = '';
+        photoPreview.src = '';
+        photoPreview.style.display = 'none';
+      },
+    }, 'Remove Photo');
+    const availCheck = el('input', { type: 'checkbox', checked: existing ? existing.available !== false : true });
+    const backdrop = el('div', { className: 'modal-backdrop' });
+    const saveBtn = el('button', { type: 'submit', className: 'btn btn-primary' }, 'Save Bulk Item');
+
+    const form = el(
+      'form',
+      {
+        style: 'display:flex;flex-direction:column;gap:10px;',
+        onSubmit: async (e) => {
+          e.preventDefault();
+          const name = nameIn.value.trim();
+          if (!name) return;
+          const priceVal = priceIn.value.trim() === '' ? null : Number(priceIn.value);
+          const next = structuredClone(menuData);
+          next.bulkOrders = next.bulkOrders || [];
+          const payload = {
+            id: existing?.id || `bulk-${slugify(name)}-${Date.now().toString(36).slice(-4)}`,
+            name,
+            pricePerKg: priceVal,
+            type: typeSel.value,
+            available: availCheck.checked,
+            photoUrl: photoIn.value.trim(),
+          };
+          if (idx >= 0 && next.bulkOrders[idx]) {
+            next.bulkOrders[idx] = payload;
+          } else {
+            next.bulkOrders.push(payload);
+          }
+          saveBtn.disabled = true;
+          await persistMenu(next, existing ? 'Bulk item updated' : 'Bulk item added');
+          backdrop.remove();
+        },
+      },
+      [
+        el('div', { className: 'card-header' }, [
+          el('h3', { className: 'card-title' }, existing ? 'Edit Bulk Order Item' : 'Add Bulk Order Item'),
+          el('button', { type: 'button', className: 'btn btn-sm btn-secondary', onClick: () => backdrop.remove() }, '✕'),
+        ]),
+        el('label', { className: 'field-label' }, ['Dish Name', nameIn]),
+        el('div', { style: 'display:grid;grid-template-columns:1fr 1fr;gap:8px;' }, [
+          el('label', { className: 'field-label' }, ['Type', typeSel]),
+          el('label', { className: 'field-label' }, ['Price Per Kg (₹)', priceIn]),
+        ]),
+        el('div', { className: 'field-label' }, [
+          'Dish Image (optional)',
+          el('div', { style: 'display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:4px;' }, [
+            photoPreview,
+            uploadPhotoBtn,
+            clearPhotoBtn,
+            photoFileIn,
+          ]),
+          el('div', { style: 'margin-top:6px;' }, photoIn),
+        ]),
+        el('label', { style: 'display:flex;align-items:center;gap:6px;cursor:pointer;' }, [availCheck, 'Available']),
+        el('div', { style: 'display:flex;justify-content:flex-end;gap:8px;margin-top:6px;' }, [
+          el('button', { type: 'button', className: 'btn btn-secondary', onClick: () => backdrop.remove() }, 'Cancel'),
+          saveBtn,
+        ]),
+      ]
+    );
+
+    backdrop.appendChild(el('div', { className: 'modal-box', style: 'max-width:500px;', onClick: (e) => e.stopPropagation() }, form));
+    backdrop.addEventListener('click', () => backdrop.remove());
+    document.body.appendChild(backdrop);
+    nameIn.focus();
+  }
+
   function openCategoryModal(existing = null) {
     const nameIn = el('input', { type: 'text', className: 'input', value: existing?.name || '', required: true });
     const nameHiIn = el('input', { type: 'text', className: 'input', value: existing?.name_hi || '', placeholder: 'Optional Hindi name' });
@@ -496,6 +618,78 @@ export async function renderMenuManagerPage(root) {
     }
 
     seedBtn.style.display = 'none';
+
+    // Bulk Orders (Per Kilo) management section
+    const bulkRows = (menuData.bulkOrders || []).map((bItem, bIdx) => {
+      const avail = bItem.available !== false;
+      const bPrice = bItem.pricePerKg != null ? `₹${bItem.pricePerKg} / kg` : 'Price not set';
+      return el(
+        'div',
+        {
+          style: `display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:rgba(216,180,94,0.06);border:1px solid rgba(216,180,94,0.35);${avail ? '' : 'opacity:0.6;'}`,
+        },
+        [
+          el('div', { style: 'display:flex;align-items:center;gap:10px;min-width:180px;flex:1;' }, [
+            bItem.photoUrl
+              ? el('img', { src: bItem.photoUrl, alt: bItem.name, style: 'width:40px;height:40px;object-fit:cover;border-radius:8px;border:1px solid var(--line-soft);flex-shrink:0;' })
+              : null,
+            el('div', {}, [
+              el('div', { style: 'font-weight:600;display:flex;align-items:center;gap:6px;' }, [
+                el('span', {
+                  style: `width:10px;height:10px;border-radius:50%;display:inline-block;background:${bItem.type === 'veg' ? '#2ECC71' : bItem.type === 'egg' ? '#F39C12' : '#E74C3C'};`,
+                }),
+                bItem.name,
+              ]),
+              el('div', { className: 'text-gold', style: 'font-size:0.84rem;margin-top:2px;' }, bPrice),
+            ]),
+          ]),
+          el('div', { style: 'display:flex;flex-wrap:wrap;gap:6px;align-items:center;' }, [
+            el(
+              'button',
+              {
+                type: 'button',
+                className: `btn btn-sm ${avail ? 'btn-primary' : 'btn-danger'}`,
+                onClick: () => {
+                  const next = structuredClone(menuData);
+                  next.bulkOrders[bIdx].available = !avail;
+                  persistMenu(next, avail ? `${bItem.name} marked Unavailable` : `${bItem.name} marked Available`);
+                },
+              },
+              avail ? 'Available' : 'Unavailable'
+            ),
+            el('button', { type: 'button', className: 'btn btn-sm btn-secondary', onClick: () => openBulkItemModal(bItem, bIdx) }, 'Edit'),
+            el(
+              'button',
+              {
+                type: 'button',
+                className: 'btn btn-sm btn-danger',
+                onClick: () => {
+                  if (!confirm(`Delete "${bItem.name}" from Bulk Orders?`)) return;
+                  const next = structuredClone(menuData);
+                  next.bulkOrders.splice(bIdx, 1);
+                  persistMenu(next, 'Bulk item deleted');
+                },
+              },
+              'Delete'
+            ),
+          ]),
+        ]
+      );
+    });
+
+    bodyHost.appendChild(
+      el('div', { className: 'card', style: 'border-color:rgba(216,180,94,0.5);' }, [
+        el('div', { className: 'card-header', style: 'flex-wrap:wrap;' }, [
+          el('div', {}, [
+            el('h3', { className: 'card-title' }, `🍲 Bulk Orders / Catering — Per Kilo (${(menuData.bulkOrders || []).length})`),
+            el('div', { className: 'text-muted', style: 'font-size:0.78rem;' }, 'Shown on bulk-orders.html poster page'),
+          ]),
+          el('button', { type: 'button', className: 'btn btn-sm btn-primary', onClick: () => openBulkItemModal(null, -1) }, '+ Bulk Item'),
+        ]),
+        el('div', { style: 'display:flex;flex-direction:column;gap:8px;' }, bulkRows),
+      ])
+    );
+
     const cats = [...menuData.categories].sort((a, b) => (a.order || 0) - (b.order || 0));
 
     cats.forEach((cat, catIdx) => {
@@ -664,6 +858,10 @@ export async function renderMenuManagerPage(root) {
           for (const si of sc.items || []) seedById.set(si.id, si);
         }
         let changed = false;
+        if ((!Array.isArray(menuData.bulkOrders) || menuData.bulkOrders.length === 0) && Array.isArray(seed?.bulkOrders)) {
+          menuData.bulkOrders = seed.bulkOrders;
+          changed = true;
+        }
         for (const sc of seed?.categories || []) {
           const existingCat = existingCatMap.get(sc.id);
           if (!existingCat) {

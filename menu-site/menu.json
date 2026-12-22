@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1766223007000,
+  "updatedAt": 1766223008000,
   "restaurant": {
     "name": "New Sitara Restaurant & Caterers",
     "whatsapp": "918830535029",
@@ -1290,6 +1290,72 @@
           "photoUrl": "./img/dishes/des-gujiya.webp"
         }
       ]
+    }
+  ],
+  "bulkOrders": [
+    {
+      "id": "bulk-chk-dum-biryani",
+      "name": "Chicken Dum Biryani",
+      "pricePerKg": 700,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-mut-dum-biryani",
+      "name": "Mutton Dum Biryani",
+      "pricePerKg": 1200,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-zam-zam-pulav",
+      "name": "Zam Zam Pulav",
+      "pricePerKg": 1200,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-chk-seekh-biryani",
+      "name": "Chicken Seekh Biryani",
+      "pricePerKg": 900,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-chk-tandoori-biryani",
+      "name": "Chicken Tandoori Biryani",
+      "pricePerKg": 1000,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-mut-pulav",
+      "name": "Mutton Pulav",
+      "pricePerKg": 1200,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-chk-pulav",
+      "name": "Chicken Pulav",
+      "pricePerKg": 700,
+      "type": "nonveg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
+      "id": "bulk-veg-biryani",
+      "name": "Veg Biryani",
+      "pricePerKg": 700,
+      "type": "veg",
+      "available": true,
+      "photoUrl": ""
     }
   ]
 }
