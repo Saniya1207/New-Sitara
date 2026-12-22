@@ -52,6 +52,12 @@ async function mergeLocalMedia(menuData) {
       if (Array.isArray(local?.bulkOrders)) {
         menuData.bulkOrders = local.bulkOrders;
       }
+    } else if (Array.isArray(local?.bulkOrders)) {
+      const localBulkMap = new Map(local.bulkOrders.map((b) => [b.id, b]));
+      for (const b of menuData.bulkOrders) {
+        const ref = localBulkMap.get(b.id);
+        if (ref && !b.photoUrl && ref.photoUrl) b.photoUrl = ref.photoUrl;
+      }
     }
     const remoteCatMap = new Map((menuData?.categories || []).map((c) => [c.id, c]));
     for (const localCat of local?.categories || []) {

@@ -107,7 +107,16 @@ async function initBulkOrdersPage() {
       }
     });
     if (Array.isArray(data?.bulkOrders) && data.bulkOrders.length > 0) {
-      renderBulkOrders(data.bulkOrders);
+      // Ensure Veg Biryani stays first and fill any missing default photoUrl from data/menu.json
+      const res = await fetch('./data/menu.json', { cache: 'no-cache' }).catch(() => null);
+      const local = res && res.ok ? await res.json().catch(() => null) : null;
+      const localMap = new Map((local?.bulkOrders || []).map((b) => [b.id, b]));
+      const merged = data.bulkOrders.map((b) => {
+        const ref = localMap.get(b.id);
+        return ref && !b.photoUrl && ref.photoUrl ? { ...b, photoUrl: ref.photoUrl } : b;
+      });
+      merged.sort((a, b) => (a.id === 'bulk-veg-biryani' ? -1 : b.id === 'bulk-veg-biryani' ? 1 : 0));
+      renderBulkOrders(merged);
     } else {
       const res = await fetch('./data/menu.json', { cache: 'no-cache' });
       const local = await res.json();

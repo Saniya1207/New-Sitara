@@ -43,7 +43,7 @@ function renderQrCardCanvas(url, labelText, sizeMode) {
 
   ctx.fillStyle = '#F6E2A0';
   ctx.font = isA5 ? '600 20px Inter, sans-serif' : '600 13px Inter, sans-serif';
-  ctx.fillText('RESTAURANT & HOTEL', w / 2, isA5 ? 114 : 82);
+  ctx.fillText('RESTAURANT & CATERERS', w / 2, isA5 ? 114 : 82);
 
   // QR white box
   const qrBoxSize = isA5 ? 460 : 240;

@@ -2,7 +2,7 @@
  * Service Worker for New Sitara Customer QR Menu.
  * Scoped strictly to /menu-site/ (./); never touches khata/admin code.
  */
-const CACHE_NAME = 'ns-menu-v29';
+const CACHE_NAME = 'ns-menu-v32';
 
 const PRECACHE_URLS = [
   './',
@@ -51,7 +51,15 @@ const PRECACHE_URLS = [
 self.addEventListener('install', (event) => {
   self.skipWaiting();
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(PRECACHE_URLS).catch(() => {}))
+    caches.open(CACHE_NAME).then((cache) =>
+      Promise.all(
+        PRECACHE_URLS.map((url) =>
+          fetch(url, { cache: 'reload' })
+            .then((res) => (res && res.ok ? cache.put(url, res) : null))
+            .catch(() => {})
+        )
+      )
+    )
   );
 });
 

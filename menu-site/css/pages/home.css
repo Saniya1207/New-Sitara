@@ -300,19 +300,21 @@
   outline: none;
 }
 
-/* Bulk Orders / Catering Banner on Home */
+/* Bulk Orders / Catering Banner on Home (below Explore Menu) */
 .bulk-home-card {
-  margin-top: 12px;
+  margin: 14px auto 0;
+  max-width: 340px;
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 12px 14px;
+  padding: 11px 14px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(201, 162, 75, 0.24) 0%, rgba(14, 47, 33, 0.92) 70%);
+  background: linear-gradient(135deg, rgba(201, 162, 75, 0.24) 0%, rgba(14, 47, 33, 0.94) 72%);
   border: 1.5px solid var(--color-gold-500);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   color: var(--color-cream-50);
   min-height: 60px;
+  text-align: left;
   transition: transform var(--transition-fast), border-color var(--transition-fast);
 }
 

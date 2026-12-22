@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1766223008000,
+  "updatedAt": 1766223009000,
   "restaurant": {
     "name": "New Sitara Restaurant & Caterers",
     "whatsapp": "918830535029",
@@ -1294,12 +1294,20 @@
   ],
   "bulkOrders": [
     {
+      "id": "bulk-veg-biryani",
+      "name": "Veg Biryani",
+      "pricePerKg": 700,
+      "type": "veg",
+      "available": true,
+      "photoUrl": ""
+    },
+    {
       "id": "bulk-chk-dum-biryani",
       "name": "Chicken Dum Biryani",
       "pricePerKg": 700,
       "type": "nonveg",
       "available": true,
-      "photoUrl": ""
+      "photoUrl": "./img/dishes/rice-chicken-dum.webp"
     },
     {
       "id": "bulk-mut-dum-biryani",
@@ -1307,7 +1315,7 @@
       "pricePerKg": 1200,
       "type": "nonveg",
       "available": true,
-      "photoUrl": ""
+      "photoUrl": "./img/dishes/rice-mutton-biryani.webp"
     },
     {
       "id": "bulk-zam-zam-pulav",
@@ -1323,7 +1331,7 @@
       "pricePerKg": 900,
       "type": "nonveg",
       "available": true,
-      "photoUrl": ""
+      "photoUrl": "./img/dishes/rice-chicken-seekh-biryani.webp"
     },
     {
       "id": "bulk-chk-tandoori-biryani",
@@ -1331,7 +1339,7 @@
       "pricePerKg": 1000,
       "type": "nonveg",
       "available": true,
-      "photoUrl": ""
+      "photoUrl": "./img/dishes/rice-chicken-tandoori-biryani.webp"
     },
     {
       "id": "bulk-mut-pulav",
@@ -1339,21 +1347,13 @@
       "pricePerKg": 1200,
       "type": "nonveg",
       "available": true,
-      "photoUrl": ""
+      "photoUrl": "./img/dishes/rice-mutton-pulav.webp"
     },
     {
       "id": "bulk-chk-pulav",
       "name": "Chicken Pulav",
       "pricePerKg": 700,
       "type": "nonveg",
-      "available": true,
-      "photoUrl": ""
-    },
-    {
-      "id": "bulk-veg-biryani",
-      "name": "Veg Biryani",
-      "pricePerKg": 700,
-      "type": "veg",
       "available": true,
       "photoUrl": ""
     }
