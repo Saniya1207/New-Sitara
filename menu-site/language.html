@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2419">
+  <meta name="description" content="Choose your preferred language (English or Hindi) for New Sitara Restaurant & Caterers Digital Menu.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Select Language — New Sitara Restaurant &amp; Caterers</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/language.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to language selection</a>
+
+  <div class="app-shell">
+    <main class="app-main lang-main" id="mainContent">
+      <h1 class="lang-title" data-i18n="language.title">Select Language</h1>
+      <p class="lang-subtitle" data-i18n="language.subtitle">Choose your preferred language</p>
+
+      <div class="lang-options" role="radiogroup" aria-label="Language options">
+        <button type="button" class="lang-card selected" data-lang="en" role="radio" aria-checked="true">
+          <span class="lang-card-left">
+            <svg class="lang-flag" viewBox="0 0 60 60" aria-hidden="true">
+              <rect width="60" height="60" fill="#012169"/>
+              <path d="M0 0L60 60M60 0L0 60" stroke="#FFF" stroke-width="10"/>
+              <path d="M0 0L60 60M60 0L0 60" stroke="#C8102E" stroke-width="5"/>
+              <path d="M30 0V60M0 30H60" stroke="#FFF" stroke-width="16"/>
+              <path d="M30 0V60M0 30H60" stroke="#C8102E" stroke-width="9"/>
+            </svg>
+            <span class="lang-name">English</span>
+          </span>
+          <span class="lang-check" aria-hidden="true">✓</span>
+        </button>
+
+        <button type="button" class="lang-card" data-lang="hi" role="radio" aria-checked="false">
+          <span class="lang-card-left">
+            <svg class="lang-flag" viewBox="0 0 60 60" aria-hidden="true">
+              <rect width="60" height="20" y="0" fill="#FF9933"/>
+              <rect width="60" height="20" y="20" fill="#FFFFFF"/>
+              <rect width="60" height="20" y="40" fill="#138808"/>
+              <circle cx="30" cy="30" r="7" fill="none" stroke="#000080" stroke-width="2"/>
+              <circle cx="30" cy="30" r="1.5" fill="#000080"/>
+            </svg>
+            <span class="lang-name">हिंदी</span>
+          </span>
+          <span class="lang-check" aria-hidden="true">✓</span>
+        </button>
+      </div>
+
+      <button type="button" class="btn btn--gold btn--block lang-confirm-btn" id="langConfirmBtn" data-i18n="language.confirm">Confirm</button>
+      <a class="lang-skip-link hidden" id="langSkipLink" href="./index.html" data-i18n="language.skip">Skip for now →</a>
+    </main>
+  </div>
+
+  <script type="module" src="./js/pages/language.js"></script>
+</body>
+</html>

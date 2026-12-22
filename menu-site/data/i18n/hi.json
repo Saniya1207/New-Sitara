@@ -1,0 +1,102 @@
+{
+  "nav": {
+    "home": "होम",
+    "menu": "मेनू",
+    "orderList": "मेरा ऑर्डर लिस्ट",
+    "language": "भाषा",
+    "about": "हमारे बारे में",
+    "contact": "संपर्क करें",
+    "terms": "नियम और नीतियाँ",
+    "chatWhatsapp": "व्हाट्सएप पर चैट करें",
+    "openMenu": "नेविगेशन मेनू खोलें",
+    "closeMenu": "नेविगेशन मेनू बंद करें"
+  },
+  "common": {
+    "table": "टेबल",
+    "half": "हाफ",
+    "full": "फुल",
+    "veg": "वेज",
+    "nonveg": "नॉन-वेज",
+    "egg": "अंडा",
+    "all": "सभी",
+    "popular": "लोकप्रिय",
+    "soldOut": "उपलब्ध नहीं",
+    "todaySpecial": "आज का स्पेशल",
+    "loading": "लोड हो रहा है...",
+    "offlineNotice": "ऑफ़लाइन मेनू दिखाया जा रहा है",
+    "retry": "पुनः प्रयास करें"
+  },
+  "home": {
+    "heroTitle": "स्वादिष्ट भोजन आपका इंतज़ार कर रहा है!",
+    "exploreMenu": "मेनू देखें",
+    "ourCategories": "हमारी श्रेणियाँ",
+    "viewAllCategories": "सभी श्रेणियाँ देखें",
+    "chatWhatsapp": "व्हाट्सएप पर चैट करें"
+  },
+  "menu": {
+    "searchPlaceholder": "डिश खोजें...",
+    "noResults": "कोई व्यंजन नहीं मिला।",
+    "resetFilters": "सभी व्यंजन दिखाएं",
+    "addedToast": "ऑर्डर लिस्ट में जोड़ा गया",
+    "quantity": "मात्रा",
+    "viewOrderList": "ऑर्डर लिस्ट देखें",
+    "view": "देखें"
+  },
+  "dish": {
+    "description": "विवरण",
+    "availableIn": "उपलब्ध:",
+    "selectSize": "पोर्शन चुनें",
+    "addToOrder": "ऑर्डर में जोड़ें",
+    "noDescription": "ताज़े मसालों और बेहतरीन सामग्री से तैयार।",
+    "currentlyUnavailable": "फिलहाल उपलब्ध नहीं है",
+    "notFoundTitle": "डिश नहीं मिली",
+    "notFoundDesc": "यह डिश हटाई जा चुकी है या लिंक अमान्य है।"
+  },
+  "order": {
+    "title": "मेरा ऑर्डर लिस्ट",
+    "estimatedTotal": "अनुमानित कुल",
+    "showWaiter": "वेटर को दिखाएं",
+    "sendWhatsapp": "व्हाट्सएप पर भेजें",
+    "clearList": "लिस्ट साफ़ करें",
+    "clearConfirmTitle": "ऑर्डर लिस्ट साफ़ करें?",
+    "clearConfirmDesc": "इससे आपकी लिस्ट के सभी आइटम हट जाएंगे।",
+    "keepList": "लिस्ट रखें",
+    "yesClear": "हाँ, साफ़ करें",
+    "clearedToast": "ऑर्डर लिस्ट साफ़ हो गई",
+    "removedToast": "आइटम हटाया गया",
+    "close": "बंद करें",
+    "emptyTitle": "आपकी ऑर्डर लिस्ट खाली है",
+    "emptyDesc": "मेनू में किसी भी डिश पर + दबाकर अपनी लिस्ट में जोड़ें।",
+    "browseMenu": "मेनू देखें",
+    "viewOnlyTitle": "केवल मेनू देखने के लिए",
+    "viewOnlyDesc": "ऑर्डर लिस्ट सुविधा अभी बंद है।",
+    "thanksFooter": "हमारे साथ भोजन करने के लिए धन्यवाद!"
+  },
+  "language": {
+    "title": "भाषा चुनें",
+    "subtitle": "अपनी पसंदीदा भाषा चुनें",
+    "confirm": "पुष्टि करें",
+    "skip": "अभी छोड़ें →"
+  },
+  "about": {
+    "title": "हमारे बारे में",
+    "lead": "जहाँ स्वाद और अपनापन मिलते हैं। प्यार और देखभाल के साथ स्वादिष्ट भोजन।",
+    "pillar1": "बेहतरीन गुणवत्ता",
+    "pillar2": "स्वच्छ रसोई",
+    "pillar3": "विनम्र सेवा",
+    "thanks": "हमारे साथ जुड़ने के लिए धन्यवाद!"
+  },
+  "contact": {
+    "title": "संपर्क करें",
+    "followUs": "फ़ॉलो करें",
+    "timingsPlaceholder": "प्रतिदिन खुला • समय जल्द अपडेट होगा",
+    "addressPlaceholder": "नालासोपारा, मुंबई"
+  },
+  "terms": {
+    "title": "नियम और नीतियाँ",
+    "termsTitle": "नियम और शर्तें",
+    "privacyTitle": "गोपनीयता नीति",
+    "refundTitle": "रिफंड और रद्दीकरण नीति",
+    "foodSafetyTitle": "खाद्य सुरक्षा दिशानिर्देश"
+  }
+}

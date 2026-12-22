@@ -1,0 +1,97 @@
+/* ==========================================================================
+   New Sitara Restaurant & Hotel — Design Tokens (theme.css)
+   Premium Mughlai / Dhaba aesthetic: Deep Forest Green, Antique Gold, Warm Cream
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --color-green-950: #071911;
+  --color-green-900: #0B2419;
+  --color-green-800: #0E2F21;
+  --color-green-700: #14402D;
+  --color-green-600: #1B523B;
+
+  /* Antique Gold */
+  --color-gold-300: #EDD58D;
+  --color-gold-400: #D8B45E;
+  --color-gold-500: #C9A24B;
+  --color-gold-600: #A9812F;
+  --color-gold-700: #85621E;
+
+  /* Warm Cream / Parchment */
+  --color-cream-50: #FFFDF7;
+  --color-cream-100: #FBF3DC;
+  --color-cream-200: #F4E7C3;
+  --color-cream-300: #EAD7A8;
+
+  /* Semantic & Dietary */
+  --color-text-dark: #1E1912;
+  --color-text-muted: #5C4F3B;
+  --color-text-light: #FBF3DC;
+  --color-text-gold: #E4C373;
+
+  --color-veg: #1B8A3D;
+  --color-nonveg: #C82828;
+  --color-egg: #C97A16;
+  --color-danger: #C82828;
+  --color-whatsapp: #1E9E49;
+  --color-whatsapp-dark: #167D39;
+
+  /* Surfaces */
+  --bg-desktop: var(--color-green-950);
+  --bg-app: var(--color-cream-100);
+  --bg-header: linear-gradient(180deg, var(--color-green-900) 0%, var(--color-green-800) 100%);
+  --bg-card: var(--color-cream-50);
+  --bg-card-tint: rgba(251, 243, 220, 0.92);
+  --bg-gold-grad: linear-gradient(135deg, #DFBE6F 0%, #C9A24B 55%, #B08734 100%);
+  --bg-green-grad: linear-gradient(180deg, var(--color-green-700) 0%, var(--color-green-900) 100%);
+
+  /* Borders & Dividers */
+  --border-gold: 1.5px solid var(--color-gold-500);
+  --border-gold-soft: 1px solid rgba(201, 162, 75, 0.42);
+  --border-cream: 1px solid rgba(251, 243, 220, 0.25);
+
+  /* Radii */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Shadows */
+  --shadow-app: 0 20px 60px rgba(0, 0, 0, 0.55);
+  --shadow-card: 0 4px 16px rgba(14, 47, 33, 0.08);
+  --shadow-gold: 0 4px 14px rgba(201, 162, 75, 0.28);
+  --shadow-sticky: 0 -6px 20px rgba(7, 25, 17, 0.18);
+
+  /* Typography */
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-script: 'Great Vibes', 'Dancing Script', cursive;
+  --font-body: 'Poppins', 'Noto Sans Devanagari', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout & Touch */
+  --app-max-width: 430px;
+  --tap-min: 44px;
+  --header-height: 76px;
+  --transition-fast: 200ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Z-index layers */
+  --z-sticky: 20;
+  --z-header: 30;
+  --z-backdrop: 40;
+  --z-drawer: 50;
+  --z-sheet: 60;
+  --z-toast: 70;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0ms;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

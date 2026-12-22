@@ -1,0 +1,1295 @@
+{
+  "updatedAt": 1766223007000,
+  "restaurant": {
+    "name": "New Sitara Restaurant & Caterers",
+    "whatsapp": "918830535029",
+    "phone_display": "88305 35029",
+    "city": "Nallasopara, Mumbai",
+    "address": "Nallasopara, Palghar, Mumbai, Maharashtra",
+    "timings": "Open Daily • 7:00 AM – 11:30 PM"
+  },
+  "specials": {
+    "wednesday": "Chicken Tandoori Biryani",
+    "friday": "Mutton Pulav",
+    "sunday": "Chicken Seekh Biryani"
+  },
+  "categories": [
+    {
+      "id": "snacks",
+      "name": "Breakfast & Snacks",
+      "name_hi": "नाश्ता और स्नैक्स",
+      "order": 1,
+      "items": [
+        {
+          "id": "snacks-tea",
+          "name": "Tea",
+          "half": 5,
+          "full": 10,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Hot, freshly brewed milk tea, strong and comforting. Served in a cup or half cup.",
+          "photoUrl": "./img/dishes/snacks-tea.webp"
+        },
+        {
+          "id": "snacks-coffee",
+          "name": "Coffee",
+          "half": null,
+          "full": 20,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Frothy hot coffee made with milk, served steaming in a classic cup.",
+          "photoUrl": "./img/dishes/snacks-coffee.webp"
+        },
+        {
+          "id": "snacks-omlet",
+          "name": "Omlet Single / Double",
+          "half": 20,
+          "full": 30,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Fluffy single-egg omelette with onion, green chilli and fresh coriander.",
+          "photoUrl": "./img/dishes/snacks-omlet.webp"
+        },
+        {
+          "id": "snacks-bhurji",
+          "name": "Bhurji Double",
+          "half": null,
+          "full": 40,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Spicy scrambled eggs with onion, tomato and green chilli, made with two eggs.",
+          "photoUrl": "./img/dishes/snacks-bhurji.webp"
+        },
+        {
+          "id": "snacks-kheema",
+          "name": "Chicken Kheema",
+          "half": 70,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Minced chicken cooked dry-masala style with onions and spices. Goes well with pav or roti.",
+          "photoUrl": "./img/dishes/snacks-kheema.webp"
+        },
+        {
+          "id": "snacks-boiled-egg",
+          "name": "Boiled Egg Single",
+          "half": null,
+          "full": 12,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Simple hard-boiled egg, served halved with a pinch of salt and pepper.",
+          "photoUrl": "./img/dishes/snacks-boiled-egg.webp"
+        },
+        {
+          "id": "snacks-samosa",
+          "name": "Samosa",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crisp pastry triangle stuffed with spiced potato and peas, served with chutney.",
+          "photoUrl": "./img/dishes/snacks-samosa.webp"
+        },
+        {
+          "id": "snacks-samosa-pav",
+          "name": "Samosa Pav",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "A hot crushed samosa tucked inside a soft pav with chutney and green chilli.",
+          "photoUrl": "./img/dishes/snacks-samosa-pav.webp"
+        },
+        {
+          "id": "snacks-vada-pav",
+          "name": "Vada Pav",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Mumbai's favourite: a spiced potato vada in a soft pav with dry garlic chutney.",
+          "photoUrl": "./img/dishes/snacks-vada-pav.webp"
+        },
+        {
+          "id": "snacks-kanda-bhajiya",
+          "name": "Kanda Bhajiya",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crunchy onion fritters fried in spiced gram-flour batter, best with chai.",
+          "photoUrl": "./img/dishes/snacks-kanda-bhajiya.webp"
+        },
+        {
+          "id": "snacks-batata-bhajiya",
+          "name": "Batata Bhajiya",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Golden potato slices dipped in seasoned gram-flour batter and fried crisp.",
+          "photoUrl": "./img/dishes/snacks-batata-bhajiya.webp"
+        },
+        {
+          "id": "snacks-bread-cutlet",
+          "name": "Bread Cutlet",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crispy bread pockets filled with spiced potato, served with chutney and sauce.",
+          "photoUrl": "./img/dishes/snacks-bread-cutlet.webp"
+        }
+      ]
+    },
+    {
+      "id": "grills",
+      "name": "Chicken Starters & Grills",
+      "name_hi": "चिकन स्टार्टर्स और ग्रिल्स",
+      "order": 2,
+      "items": [
+        {
+          "id": "grill-chk-tandoori",
+          "name": "Chicken Tandoori",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Whole chicken marinated in yogurt and spices, roasted in the tandoor until smoky.",
+          "photoUrl": "./img/dishes/grill-chk-tandoori.webp"
+        },
+        {
+          "id": "grill-chk-leg",
+          "name": "Chicken Tandoori Leg Piece",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Juicy leg piece marinated in red tandoori masala and grilled with a charred finish.",
+          "photoUrl": "./img/dishes/grill-chk-leg.webp"
+        },
+        {
+          "id": "grill-chk-seekh",
+          "name": "Chicken Seekh Kebab",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Minced chicken blended with herbs and spices, skewered and grilled.",
+          "photoUrl": "./img/dishes/grill-chk-seekh.webp"
+        },
+        {
+          "id": "grill-chk-tikka",
+          "name": "Chicken Tikka",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Boneless chicken cubes marinated in spiced yogurt and grilled with onion and lemon.",
+          "photoUrl": "./img/dishes/grill-chk-tikka.webp"
+        },
+        {
+          "id": "grill-chk-malai",
+          "name": "Chicken Malai Tikka",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Creamy, mildly spiced boneless chicken tikka, soft and melt-in-the-mouth.",
+          "photoUrl": "./img/dishes/grill-chk-malai.webp"
+        },
+        {
+          "id": "grill-chk-hariyali",
+          "name": "Chicken Hariyali Tikka",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken tikka marinated in a green mint-coriander paste, grilled to perfection.",
+          "photoUrl": "./img/dishes/grill-chk-hariyali.webp"
+        }
+      ]
+    },
+    {
+      "id": "momos",
+      "name": "Momos",
+      "name_hi": "मोमोज़",
+      "order": 3,
+      "items": [
+        {
+          "id": "momo-chk-steam",
+          "name": "Chicken Steam Momo",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Soft steamed dumplings stuffed with seasoned minced chicken, served with spicy red chutney.",
+          "photoUrl": "./img/dishes/momo-chk-steam.webp"
+        },
+        {
+          "id": "momo-chk-fried",
+          "name": "Chicken Fried Momo",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken momos fried golden and crisp, served with chutney and mayo.",
+          "photoUrl": "./img/dishes/momo-chk-fried.webp"
+        },
+        {
+          "id": "momo-chk-tandoori",
+          "name": "Chicken Tandoori Momo",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken momos coated in tandoori masala and grilled, with mint chutney.",
+          "photoUrl": "./img/dishes/momo-chk-tandoori.webp"
+        },
+        {
+          "id": "momo-paneer-steam",
+          "name": "Paneer Steam Momo",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Steamed dumplings filled with spiced paneer and vegetables.",
+          "photoUrl": "./img/dishes/momo-paneer-steam.webp"
+        },
+        {
+          "id": "momo-paneer-fried",
+          "name": "Paneer Fried Momo",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crisp fried paneer momos served with a creamy dip and red chutney.",
+          "photoUrl": "./img/dishes/momo-paneer-fried.webp"
+        },
+        {
+          "id": "momo-paneer-tandoori",
+          "name": "Paneer Tandoori Momo",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer momos tossed in tandoori spices and grilled, served with mint chutney.",
+          "photoUrl": "./img/dishes/momo-paneer-tandoori.webp"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "name": "Soup",
+      "name_hi": "सूप",
+      "order": 4,
+      "items": [
+        {
+          "id": "soup-veg-manchow",
+          "name": "Veg Manchow Soup",
+          "half": 50,
+          "full": 70,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Hot, spicy vegetable soup with garlic and soy, topped with crispy fried noodles.",
+          "photoUrl": "./img/dishes/soup-veg-manchow.webp"
+        },
+        {
+          "id": "soup-veg-hot-sour",
+          "name": "Veg Hot & Sour Soup",
+          "half": 50,
+          "full": 70,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Tangy, peppery vegetable soup with a mild spicy kick.",
+          "photoUrl": "./img/dishes/soup-veg-hot-sour.webp"
+        },
+        {
+          "id": "soup-chk-manchow",
+          "name": "Chicken Manchow Soup",
+          "half": 50,
+          "full": 70,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Thick, spicy soup with shredded chicken, garlic and crunchy noodles.",
+          "photoUrl": "./img/dishes/soup-chk-manchow.webp"
+        },
+        {
+          "id": "soup-chk-hot-sour",
+          "name": "Chicken Hot & Sour Soup",
+          "half": 50,
+          "full": 70,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Spicy and tangy soup with chicken shreds, vinegar and pepper.",
+          "photoUrl": "./img/dishes/soup-chk-hot-sour.webp"
+        }
+      ]
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese",
+      "name_hi": "चाइनीज़",
+      "order": 5,
+      "items": [
+        {
+          "id": "chi-chk-chilli",
+          "name": "Chicken Chilli (Gravy / Dry)",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Chicken tossed with capsicum, onion and green chilli in a hot soy-garlic sauce.",
+          "photoUrl": "./img/dishes/chi-chk-chilli.webp"
+        },
+        {
+          "id": "chi-chk-manchurian",
+          "name": "Chicken Manchurian (Gravy / Dry)",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Fried chicken balls in a tangy, spicy Manchurian sauce with garlic and spring onion.",
+          "photoUrl": "./img/dishes/chi-chk-manchurian.webp"
+        },
+        {
+          "id": "chi-chk-schezwan",
+          "name": "Chicken Schezwan",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken in a fiery Schezwan sauce made with red chilli and garlic.",
+          "photoUrl": "./img/dishes/chi-chk-schezwan.webp"
+        },
+        {
+          "id": "chi-chk-chopsey",
+          "name": "Chicken American Chopsey",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Crispy noodles topped with chicken and vegetables in a sweet-and-sour sauce.",
+          "photoUrl": "./img/dishes/chi-chk-chopsey.webp"
+        },
+        {
+          "id": "chi-chk-manchurian-rice",
+          "name": "Chicken Manchurian Fried Rice",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Fried rice served with chicken Manchurian gravy on the side.",
+          "photoUrl": "./img/dishes/chi-chk-manchurian-rice.webp"
+        },
+        {
+          "id": "chi-triple-rice",
+          "name": "Chicken / Veg Triple Fried Rice",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Rice, noodles and gravy cooked together with vegetables and egg or chicken.",
+          "photoUrl": "./img/dishes/chi-triple-rice.webp"
+        },
+        {
+          "id": "chi-triple-noodles",
+          "name": "Chicken / Veg Triple Noodles",
+          "half": 120,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Noodles tossed with rice and a spicy Schezwan gravy, with chicken or veg.",
+          "photoUrl": "./img/dishes/chi-triple-noodles.webp"
+        },
+        {
+          "id": "chi-chk-65",
+          "name": "Chicken 65",
+          "half": null,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Spicy, deep-fried chicken bites with curry leaves and a red-chilli kick.",
+          "photoUrl": "./img/dishes/chi-chk-65.webp"
+        },
+        {
+          "id": "chi-egg-rice",
+          "name": "Egg Fried Rice",
+          "half": 80,
+          "full": 140,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Wok-tossed rice with scrambled egg, spring onion and soy sauce.",
+          "photoUrl": "./img/dishes/chi-egg-rice.webp"
+        },
+        {
+          "id": "chi-chk-rice-red",
+          "name": "Chicken Fried Rice Red",
+          "half": 80,
+          "full": 140,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Spicy red-chilli fried rice with chicken pieces and vegetables.",
+          "photoUrl": "./img/dishes/chi-chk-rice-red.webp"
+        },
+        {
+          "id": "chi-boiled-chk-rice",
+          "name": "Boiled Chicken Fried Rice",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Fried rice with boiled chicken pieces, vegetables and light seasoning.",
+          "photoUrl": "./img/dishes/chi-boiled-chk-rice.webp"
+        },
+        {
+          "id": "chi-chk-schezwan-rice",
+          "name": "Chicken Schezwan Fried Rice",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Rice tossed with chicken in spicy Schezwan sauce.",
+          "photoUrl": "./img/dishes/chi-chk-schezwan-rice.webp"
+        },
+        {
+          "id": "chi-chk-hongkong-rice",
+          "name": "Chicken Hongkong Fried Rice",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Wok-fried rice with chicken and vegetables in Hong Kong-style seasoning.",
+          "photoUrl": "./img/dishes/chi-chk-hongkong-rice.webp"
+        },
+        {
+          "id": "chi-chk-singapore-rice",
+          "name": "Chicken Singapore Fried Rice",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken fried rice with a light curry-powder flavour and mixed vegetables.",
+          "photoUrl": ""
+        },
+        {
+          "id": "chi-chk-hakka-noodles",
+          "name": "Chicken Hakka Noodles",
+          "half": 80,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Classic stir-fried noodles with chicken, cabbage, carrot and soy sauce.",
+          "photoUrl": "./img/dishes/chi-chk-hakka-noodles.webp",
+          "note": "price handwritten, confirm"
+        },
+        {
+          "id": "chi-chk-schezwan-noodles",
+          "name": "Chicken Schezwan Noodles",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Noodles with chicken tossed in hot Schezwan sauce.",
+          "photoUrl": "./img/dishes/chi-chk-schezwan-noodles.webp"
+        },
+        {
+          "id": "chi-veg-noodles",
+          "name": "Veg Noodles",
+          "half": 70,
+          "full": 120,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Stir-fried noodles with cabbage, carrot, capsicum and soy sauce.",
+          "photoUrl": "./img/dishes/chi-veg-noodles.webp"
+        },
+        {
+          "id": "chi-veg-rice",
+          "name": "Veg Fried Rice",
+          "half": 70,
+          "full": 120,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Wok-tossed rice with fresh vegetables and spring onion.",
+          "photoUrl": "./img/dishes/chi-veg-rice.webp"
+        },
+        {
+          "id": "chi-paneer-chilly",
+          "name": "Paneer Chilly",
+          "half": 120,
+          "full": 200,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer cubes tossed with capsicum and onion in a spicy soy-chilli sauce.",
+          "photoUrl": "./img/dishes/chi-paneer-chilly.webp"
+        },
+        {
+          "id": "chi-paneer-rice",
+          "name": "Paneer Fried Rice",
+          "half": 90,
+          "full": 160,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Fried rice with soft paneer cubes and vegetables.",
+          "photoUrl": "./img/dishes/chi-paneer-rice.webp"
+        },
+        {
+          "id": "chi-paneer-noodles",
+          "name": "Paneer Noodles",
+          "half": 90,
+          "full": 160,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Stir-fried noodles with paneer and crunchy vegetables.",
+          "photoUrl": "./img/dishes/chi-paneer-noodles.webp"
+        }
+      ]
+    },
+    {
+      "id": "veg",
+      "name": "Veg",
+      "name_hi": "वेज",
+      "order": 6,
+      "items": [
+        {
+          "id": "veg-sadi-dal",
+          "name": "Sadi Dal",
+          "half": 40,
+          "full": 70,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Simple everyday yellow dal with light tempering, home-style and comforting.",
+          "photoUrl": "./img/dishes/veg-sadi-dal.webp"
+        },
+        {
+          "id": "veg-dal-fry",
+          "name": "Dal Fry",
+          "half": 50,
+          "full": 80,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Yellow lentils tempered with garlic, cumin and onion.",
+          "photoUrl": "./img/dishes/veg-dal-fry.webp"
+        },
+        {
+          "id": "veg-dal-tadka",
+          "name": "Dal Tadka",
+          "half": 60,
+          "full": 100,
+          "type": "veg",
+          "available": true,
+          "popular": true,
+          "description": "Yellow dal finished with a smoky ghee tadka of garlic, cumin and red chilli.",
+          "photoUrl": "./img/dishes/veg-dal-tadka.webp"
+        },
+        {
+          "id": "veg-bhaji",
+          "name": "Bhaji",
+          "half": 50,
+          "full": 80,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Mixed vegetable bhaji cooked in a spicy masala, best with pav or roti.",
+          "photoUrl": "./img/dishes/veg-bhaji.webp"
+        },
+        {
+          "id": "veg-chana-masala",
+          "name": "Chana Masala",
+          "half": 50,
+          "full": 80,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Chickpeas simmered in a thick, tangy onion-tomato gravy.",
+          "photoUrl": "./img/dishes/veg-chana-masala.webp"
+        },
+        {
+          "id": "veg-paneer-masala",
+          "name": "Paneer Masala",
+          "half": 90,
+          "full": 160,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer cubes cooked in a spicy onion-tomato masala.",
+          "photoUrl": "./img/dishes/veg-paneer-masala.webp"
+        },
+        {
+          "id": "veg-paneer-mutter",
+          "name": "Paneer Mutter Masala",
+          "half": 90,
+          "full": 160,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer and green peas in a rich, mildly spiced gravy.",
+          "photoUrl": "./img/dishes/veg-paneer-mutter.webp"
+        },
+        {
+          "id": "veg-paneer-butter",
+          "name": "Paneer Butter Masala",
+          "half": 100,
+          "full": 180,
+          "type": "veg",
+          "available": true,
+          "popular": true,
+          "description": "Soft paneer in a creamy, buttery tomato gravy.",
+          "photoUrl": "./img/dishes/veg-paneer-butter.webp"
+        },
+        {
+          "id": "veg-paneer-kadai",
+          "name": "Paneer Kadai",
+          "half": null,
+          "full": 180,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer with capsicum and onion in a bold, freshly ground kadai masala.",
+          "photoUrl": "./img/dishes/veg-paneer-kadai.webp"
+        },
+        {
+          "id": "veg-paneer-handi",
+          "name": "Paneer Handi",
+          "half": null,
+          "full": 180,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer cooked handi-style in a rich, slow-simmered gravy.",
+          "photoUrl": "./img/dishes/veg-paneer-handi.webp"
+        },
+        {
+          "id": "veg-paneer-bhurji",
+          "name": "Paneer Bhurji",
+          "half": null,
+          "full": 180,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crumbled paneer scrambled with onion, tomato and spices.",
+          "photoUrl": "./img/dishes/veg-paneer-bhurji.webp"
+        },
+        {
+          "id": "veg-paneer-palak",
+          "name": "Paneer Palak",
+          "half": 90,
+          "full": 160,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer in a smooth spinach gravy with garlic and mild spices.",
+          "photoUrl": "./img/dishes/veg-paneer-palak.webp"
+        },
+        {
+          "id": "veg-aloo-palak",
+          "name": "Aloo Palak",
+          "half": 50,
+          "full": 80,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Potatoes cooked with fresh spinach and light spices.",
+          "photoUrl": "./img/dishes/veg-aloo-palak.webp"
+        },
+        {
+          "id": "veg-aloo-mutter",
+          "name": "Aloo Mutter",
+          "half": 50,
+          "full": 80,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Potato and green peas in a spiced tomato gravy.",
+          "photoUrl": "./img/dishes/veg-aloo-mutter.webp"
+        }
+      ]
+    },
+    {
+      "id": "egg",
+      "name": "Egg",
+      "name_hi": "अंडा",
+      "order": 7,
+      "items": [
+        {
+          "id": "egg-masala",
+          "name": "Egg Masala",
+          "half": 50,
+          "full": 80,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Boiled eggs simmered in a spicy onion-tomato masala.",
+          "photoUrl": "./img/dishes/egg-masala.webp"
+        },
+        {
+          "id": "egg-todfod",
+          "name": "Egg Todfod",
+          "half": 50,
+          "full": 80,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Eggs broken and tossed in a fiery, thick masala. A dhaba-style favourite.",
+          "photoUrl": "./img/dishes/egg-todfod.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "name": "Chicken",
+      "name_hi": "चिकन",
+      "order": 8,
+      "items": [
+        {
+          "id": "chk-seekh-masala",
+          "name": "Chicken Seekh Masala",
+          "half": null,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Seekh kebab pieces in a spicy masala gravy.",
+          "photoUrl": "./img/dishes/chk-seekh-masala.webp"
+        },
+        {
+          "id": "chk-kofta-masala",
+          "name": "Chicken Kofta Masala",
+          "half": null,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Soft chicken koftas in a rich, spiced gravy.",
+          "photoUrl": "./img/dishes/chk-kofta-masala.webp"
+        },
+        {
+          "id": "chk-korma",
+          "name": "Chicken Korma",
+          "half": 70,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken in a mild, creamy gravy with nuts and whole spices.",
+          "photoUrl": "./img/dishes/chk-korma.webp"
+        },
+        {
+          "id": "chk-mughlai",
+          "name": "Chicken Mughlai",
+          "half": 100,
+          "full": 180,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Rich Mughlai-style chicken in a creamy cashew and spice gravy.",
+          "photoUrl": "./img/dishes/chk-mughlai.webp"
+        },
+        {
+          "id": "chk-butter",
+          "name": "Butter Chicken",
+          "half": 100,
+          "full": 180,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Tender chicken in a smooth, buttery tomato gravy.",
+          "photoUrl": "./img/dishes/chk-butter.webp"
+        },
+        {
+          "id": "chk-kadai",
+          "name": "Chicken Kadai",
+          "half": 100,
+          "full": 180,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken cooked with capsicum and ground kadai spices in a thick masala.",
+          "photoUrl": "./img/dishes/chk-kadai.webp"
+        },
+        {
+          "id": "chk-palak",
+          "name": "Chicken Palak",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken in a creamy spinach gravy.",
+          "photoUrl": "./img/dishes/chk-palak.webp"
+        },
+        {
+          "id": "chk-handi",
+          "name": "Chicken Handi",
+          "half": 100,
+          "full": 180,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken slow-cooked in a clay handi with a rich masala.",
+          "photoUrl": "./img/dishes/chk-handi.webp"
+        },
+        {
+          "id": "chk-kabul",
+          "name": "Chicken Kabul",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken in a creamy gravy with dry fruits and mild spices, Kabuli-style.",
+          "photoUrl": "./img/dishes/chk-kabul.webp"
+        },
+        {
+          "id": "chk-shimla",
+          "name": "Shimla Chicken",
+          "half": 90,
+          "full": 160,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken cooked with capsicum and a mild, aromatic masala.",
+          "photoUrl": "./img/dishes/chk-shimla.webp"
+        },
+        {
+          "id": "chk-masala",
+          "name": "Chicken Masala",
+          "half": 70,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Classic home-style chicken curry in a spiced onion-tomato masala.",
+          "photoUrl": "./img/dishes/chk-masala.webp"
+        }
+      ]
+    },
+    {
+      "id": "mutton",
+      "name": "Mutton",
+      "name_hi": "मटन",
+      "order": 9,
+      "items": [
+        {
+          "id": "mut-dal-gosht",
+          "name": "Dal Gosht",
+          "half": 100,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Tender mutton slow-cooked with lentils and spices.",
+          "photoUrl": "./img/dishes/mut-dal-gosht.webp"
+        },
+        {
+          "id": "mut-korma",
+          "name": "Mutton Korma",
+          "half": 100,
+          "full": 190,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton in a rich, mildly spiced creamy gravy.",
+          "photoUrl": "./img/dishes/mut-korma.webp"
+        },
+        {
+          "id": "mut-kadai",
+          "name": "Mutton Kadai",
+          "half": 110,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton with capsicum and tomato in a bold kadai masala.",
+          "photoUrl": "./img/dishes/mut-kadai.webp"
+        },
+        {
+          "id": "mut-masala",
+          "name": "Mutton Masala",
+          "half": 100,
+          "full": 190,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Tender mutton in a thick, spicy masala gravy.",
+          "photoUrl": "./img/dishes/mut-masala.webp"
+        },
+        {
+          "id": "mut-mughlai",
+          "name": "Mutton Mughlai",
+          "half": 120,
+          "full": 220,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Rich Mughlai-style mutton in a creamy, nutty gravy.",
+          "photoUrl": "./img/dishes/mut-mughlai.webp"
+        },
+        {
+          "id": "mut-palak",
+          "name": "Mutton Palak",
+          "half": 110,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton cooked in a smooth spinach gravy.",
+          "photoUrl": "./img/dishes/mut-palak.webp"
+        },
+        {
+          "id": "mut-kabuli",
+          "name": "Mutton Kabuli",
+          "half": 110,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton in a creamy gravy with dry fruits and mild spices.",
+          "photoUrl": "./img/dishes/mut-kabuli.webp"
+        },
+        {
+          "id": "mut-shimla",
+          "name": "Mutton Shimla",
+          "half": 110,
+          "full": 200,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton cooked with capsicum and a mild masala.",
+          "photoUrl": "./img/dishes/mut-shimla.webp"
+        }
+      ]
+    },
+    {
+      "id": "roti",
+      "name": "Roti",
+      "name_hi": "रोटी",
+      "order": 10,
+      "items": [
+        {
+          "id": "roti-chapati",
+          "name": "Chapati",
+          "half": null,
+          "full": 7,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Soft, thin whole-wheat roti cooked on the tawa.",
+          "photoUrl": "./img/dishes/roti-chapati.webp"
+        },
+        {
+          "id": "roti-butter-chapati",
+          "name": "Butter Chapati",
+          "half": null,
+          "full": 14,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Soft chapati brushed with butter.",
+          "photoUrl": "./img/dishes/roti-butter-chapati.webp"
+        },
+        {
+          "id": "roti-paratha",
+          "name": "Paratha",
+          "half": null,
+          "full": 15,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Flaky, layered paratha cooked golden on the tawa.",
+          "photoUrl": "./img/dishes/roti-paratha.webp",
+          "note": "price handwritten, confirm"
+        },
+        {
+          "id": "roti-tandoori",
+          "name": "Tandoori Roti",
+          "half": null,
+          "full": 7,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Whole-wheat roti baked in the tandoor with a lightly charred crust.",
+          "photoUrl": "./img/dishes/roti-tandoori.webp",
+          "note": "price handwritten, confirm"
+        },
+        {
+          "id": "roti-butter-tandoori",
+          "name": "Butter Tandoori Roti",
+          "half": null,
+          "full": 14,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Tandoori roti finished with a generous spread of butter.",
+          "photoUrl": "./img/dishes/roti-butter-tandoori.webp"
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "name": "Rice & Biryani",
+      "name_hi": "चावल और बिरयानी",
+      "order": 11,
+      "items": [
+        {
+          "id": "rice-white",
+          "name": "White Rice",
+          "half": 25,
+          "full": 40,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Plain steamed basmati rice.",
+          "photoUrl": "./img/dishes/rice-white.webp"
+        },
+        {
+          "id": "rice-biryani",
+          "name": "Biryani Rice",
+          "half": 40,
+          "full": 70,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Fragrant rice cooked with biryani spices and herbs.",
+          "photoUrl": "./img/dishes/rice-biryani.webp"
+        },
+        {
+          "id": "rice-jeera",
+          "name": "Jeera Rice",
+          "half": 40,
+          "full": 70,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Basmati rice tempered with cumin and ghee.",
+          "photoUrl": "./img/dishes/rice-jeera.webp"
+        },
+        {
+          "id": "rice-egg-biryani",
+          "name": "Egg Biryani",
+          "half": 60,
+          "full": 100,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Aromatic biryani rice layered with spiced boiled eggs.",
+          "photoUrl": "./img/dishes/rice-egg-biryani.webp"
+        },
+        {
+          "id": "rice-chicken-dum",
+          "name": "Chicken Dum Biryani",
+          "half": 70,
+          "full": 120,
+          "type": "nonveg",
+          "available": true,
+          "popular": true,
+          "description": "Chicken and fragrant rice slow-cooked on dum with whole spices.",
+          "photoUrl": "./img/dishes/rice-chicken-dum.webp"
+        },
+        {
+          "id": "rice-mutton-pulav",
+          "name": "Mutton Pulav",
+          "half": 90,
+          "full": 170,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Light, aromatic rice cooked with tender mutton pieces. Served on Fridays.",
+          "photoUrl": "./img/dishes/rice-mutton-pulav.webp",
+          "special_day": "friday"
+        },
+        {
+          "id": "rice-chicken-seekh-biryani",
+          "name": "Chicken Seekh Biryani",
+          "half": 80,
+          "full": 140,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Biryani topped with juicy seekh kebabs. Served on Sundays.",
+          "photoUrl": "./img/dishes/rice-chicken-seekh-biryani.webp",
+          "special_day": "sunday"
+        },
+        {
+          "id": "rice-chicken-tandoori-biryani",
+          "name": "Chicken Tandoori Biryani",
+          "half": 80,
+          "full": 140,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Biryani served with smoky tandoori chicken. Served on Wednesdays.",
+          "photoUrl": "./img/dishes/rice-chicken-tandoori-biryani.webp",
+          "special_day": "wednesday"
+        },
+        {
+          "id": "rice-mutton-biryani",
+          "name": "Mutton Biryani",
+          "half": null,
+          "full": null,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Rich biryani with tender mutton pieces and fragrant spiced rice.",
+          "photoUrl": "./img/dishes/rice-mutton-biryani.webp",
+          "special_day": "friday"
+        }
+      ]
+    },
+    {
+      "id": "thali",
+      "name": "Lunch / Dinner Thali",
+      "name_hi": "लंच / डिनर थाली",
+      "order": 12,
+      "items": [
+        {
+          "id": "thali-veg",
+          "name": "Veg Thali",
+          "half": null,
+          "full": 60,
+          "type": "veg",
+          "available": true,
+          "popular": true,
+          "description": "Dal, vegetable, rice, roti and salad served on one plate.",
+          "photoUrl": "./img/dishes/thali-veg.webp"
+        },
+        {
+          "id": "thali-egg",
+          "name": "Egg Thali",
+          "half": null,
+          "full": 80,
+          "type": "egg",
+          "available": true,
+          "popular": false,
+          "description": "Egg curry with rice, roti, dal and salad.",
+          "photoUrl": "./img/dishes/thali-egg.webp"
+        },
+        {
+          "id": "thali-chicken",
+          "name": "Chicken Thali",
+          "half": null,
+          "full": 100,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Chicken curry with rice, roti, dal and salad.",
+          "photoUrl": "./img/dishes/thali-chicken.webp"
+        },
+        {
+          "id": "thali-mutton",
+          "name": "Mutton Thali",
+          "half": null,
+          "full": 140,
+          "type": "nonveg",
+          "available": true,
+          "popular": false,
+          "description": "Mutton curry with rice, roti, dal and salad.",
+          "photoUrl": "./img/dishes/thali-mutton.webp"
+        },
+        {
+          "id": "thali-paneer",
+          "name": "Paneer Thali",
+          "half": null,
+          "full": 130,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Paneer curry with rice, roti, dal and salad.",
+          "photoUrl": "./img/dishes/thali-paneer.webp"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "name": "Desserts",
+      "name_hi": "मिठाइयाँ",
+      "order": 13,
+      "items": [
+        {
+          "id": "des-gulab-jamun",
+          "name": "Gulab Jamun",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Soft milk-solid dumplings soaked in warm saffron sugar syrup.",
+          "photoUrl": "./img/dishes/des-gulab-jamun.webp"
+        },
+        {
+          "id": "des-rasgulla",
+          "name": "Rasgulla",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Spongy cottage-cheese balls soaked in light sugar syrup.",
+          "photoUrl": "./img/dishes/des-rasgulla.webp"
+        },
+        {
+          "id": "des-gujiya",
+          "name": "Gujiya",
+          "half": null,
+          "full": null,
+          "type": "veg",
+          "available": true,
+          "popular": false,
+          "description": "Crisp pastry parcels filled with sweet khoya and dry fruits.",
+          "photoUrl": "./img/dishes/des-gujiya.webp"
+        }
+      ]
+    }
+  ]
+}

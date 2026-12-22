@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 72" fill="none">
+  <defs>
+    <linearGradient id="nsGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E2A0"/>
+      <stop offset="50%" stop-color="#D9AE4F"/>
+      <stop offset="100%" stop-color="#BC8136"/>
+    </linearGradient>
+  </defs>
+  <!-- Golden arc -->
+  <path d="M12 60 Q60 12 108 60" stroke="url(#nsGold)" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+  <path d="M22 62 Q60 22 98 62" stroke="url(#nsGold)" stroke-width="1.4" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <!-- 5-point star -->
+  <polygon points="60,6 66.5,22 84,22.8 70,33.5 74.8,50 60,40.5 45.2,50 50,33.5 36,22.8 53.5,22" fill="url(#nsGold)" stroke="#6C502C" stroke-width="1"/>
+</svg>

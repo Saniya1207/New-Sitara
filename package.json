@@ -1,0 +1,16 @@
+{
+  "name": "new-sitara-khata",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "New Sitara Khata PWA for New Sitara Restaurant & Caterers",
+  "scripts": {
+    "test": "node --test tests/reports.test.js",
+    "test:rules": "firebase emulators:exec --only firestore \"node --test tests/rules.test.js\"",
+    "icons": "node scripts/generate-icons.mjs"
+  },
+  "devDependencies": {
+    "@firebase/rules-unit-testing": "^4.0.0",
+    "firebase": "^11.0.2"
+  }
+}

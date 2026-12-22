@@ -1,0 +1,703 @@
+/* ==========================================================================
+   New Sitara Restaurant & Hotel — Reusable UI Components (components.css)
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-body);
+  color: var(--color-text-dark);
+  background: radial-gradient(circle at 50% 0%, #123827 0%, var(--bg-desktop) 70%);
+  display: flex;
+  justify-content: center;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Skip Link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  background: var(--color-gold-500);
+  color: var(--color-green-950);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+}
+.skip-link:focus {
+  left: 12px;
+}
+
+/* App Shell (360-430px mobile full-screen, centered on desktop) */
+.app-shell {
+  width: 100%;
+  max-width: var(--app-max-width);
+  min-height: 100dvh;
+  background-color: var(--bg-app);
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(201, 162, 75, 0.08) 0%, transparent 45%),
+    radial-gradient(circle at 85% 75%, rgba(201, 162, 75, 0.08) 0%, transparent 45%);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow-x: clip;
+  animation: pageFadeIn var(--transition-fast) both;
+}
+
+.app-shell--dark {
+  background-color: var(--color-green-900);
+  background-image:
+    radial-gradient(circle at 50% 25%, rgba(201, 162, 75, 0.14) 0%, transparent 55%),
+    linear-gradient(180deg, var(--color-green-900) 0%, var(--color-green-950) 100%);
+  color: var(--color-text-light);
+}
+
+@media (min-width: 480px) {
+  .app-shell {
+    border-left: 1px solid rgba(201, 162, 75, 0.35);
+    border-right: 1px solid rgba(201, 162, 75, 0.35);
+    box-shadow: var(--shadow-app);
+  }
+}
+
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.app-main {
+  flex: 1 1 auto;
+  padding: 16px 16px 28px;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================================================
+   Top App Bar (Curved Green Header with Gold Trim)
+   ========================================================================== */
+.app-bar {
+  position: sticky;
+  top: 0;
+  z-index: var(--z-header);
+  background: var(--bg-header);
+  color: var(--color-text-light);
+  padding: 10px 12px 16px;
+  border-bottom: 2px solid var(--color-gold-500);
+  border-bottom-left-radius: 22px;
+  border-bottom-right-radius: 22px;
+  box-shadow: 0 4px 16px rgba(7, 25, 17, 0.28);
+}
+
+.app-bar-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: var(--tap-min);
+}
+
+.app-bar-left,
+.app-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 44px;
+}
+
+.app-bar-right {
+  justify-content: flex-end;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  padding: 0 8px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-gold-300);
+  cursor: pointer;
+  position: relative;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.icon-btn:hover,
+.icon-btn:focus-visible {
+  background: rgba(201, 162, 75, 0.14);
+  border-color: rgba(201, 162, 75, 0.4);
+  outline: none;
+}
+
+.icon-btn:active {
+  transform: scale(0.96);
+}
+
+.lang-chip-btn {
+  width: 36px;
+  height: 36px;
+  min-width: var(--tap-min);
+  min-height: var(--tap-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-gold-300);
+}
+
+.lang-chip-circle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-gold-400);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(201, 162, 75, 0.12);
+}
+
+.cart-badge-count {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: var(--radius-pill);
+  background: var(--color-gold-500);
+  color: var(--color-green-950);
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 18px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+.app-bar-brand {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  min-width: 0;
+}
+
+.app-bar-star {
+  width: 24px;
+  height: 24px;
+  margin-bottom: 2px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.4));
+}
+
+.app-bar-title {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: var(--color-gold-300);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}
+
+.app-bar-subtitle {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  color: var(--color-cream-200);
+  opacity: 0.9;
+  letter-spacing: 0.04em;
+}
+
+.table-chip-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 6px;
+}
+
+.table-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(201, 162, 75, 0.55);
+  background: rgba(201, 162, 75, 0.14);
+  color: var(--color-gold-300);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+/* ==========================================================================
+   Slide-in Navigation Drawer
+   ========================================================================== */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 18, 12, 0.68);
+  backdrop-filter: blur(2px);
+  z-index: var(--z-backdrop);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast);
+}
+
+.drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.nav-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(300px, 84vw);
+  background: linear-gradient(180deg, var(--color-green-900) 0%, var(--color-green-950) 100%);
+  color: var(--color-text-light);
+  border-right: 1.5px solid var(--color-gold-500);
+  z-index: var(--z-drawer);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(-104%);
+  transition: transform var(--transition-fast);
+  box-shadow: 10px 0 32px rgba(0, 0, 0, 0.5);
+}
+
+.nav-drawer.open {
+  transform: translateX(0);
+}
+
+.drawer-header {
+  padding: 18px 16px 14px;
+  border-bottom: 1px solid rgba(201, 162, 75, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.drawer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.drawer-brand-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-gold-300);
+  line-height: 1.2;
+}
+
+.drawer-brand-tag {
+  font-family: var(--font-script);
+  font-size: 0.95rem;
+  color: var(--color-cream-200);
+}
+
+.drawer-nav {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  padding: 10px 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.drawer-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: var(--tap-min);
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  color: var(--color-cream-100);
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.drawer-link:hover,
+.drawer-link:focus-visible {
+  background: rgba(201, 162, 75, 0.14);
+  color: var(--color-gold-300);
+  outline: none;
+}
+
+.drawer-link.active {
+  background: rgba(201, 162, 75, 0.22);
+  color: var(--color-gold-300);
+  border: 1px solid rgba(201, 162, 75, 0.45);
+}
+
+.drawer-divider {
+  height: 1px;
+  background: rgba(201, 162, 75, 0.22);
+  margin: 8px 6px;
+}
+
+.drawer-link--wa {
+  background: rgba(30, 158, 73, 0.2);
+  border: 1px solid rgba(37, 211, 102, 0.45);
+  color: #DDFCE8;
+}
+
+/* ==========================================================================
+   Gold-Bordered Cards & Corner Ornaments
+   ========================================================================== */
+.gold-card {
+  position: relative;
+  background: var(--bg-card);
+  border: var(--border-gold);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 16px;
+}
+
+.gold-card--cream {
+  background: var(--color-cream-100);
+}
+
+.corner-ornament {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+  color: var(--color-gold-500);
+  opacity: 0.78;
+}
+.corner-ornament--tl { top: 6px; left: 6px; }
+.corner-ornament--tr { top: 6px; right: 6px; transform: scaleX(-1); }
+.corner-ornament--bl { bottom: 6px; left: 6px; transform: scaleY(-1); }
+.corner-ornament--br { bottom: 6px; right: 6px; transform: scale(-1, -1); }
+
+/* ==========================================================================
+   Section Title with Gold Line Ornaments
+   ========================================================================== */
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 16px 0 12px;
+  color: var(--color-green-900);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.section-heading--light {
+  color: var(--color-gold-300);
+}
+
+.section-heading::before,
+.section-heading::after {
+  content: '';
+  flex: 1 1 auto;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, var(--color-gold-500), transparent);
+}
+
+/* ==========================================================================
+   Pill Buttons (Gold, Green, WhatsApp, Outline)
+   ========================================================================== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--tap-min);
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid transparent;
+  font-weight: 600;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: center;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), filter var(--transition-fast);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--color-gold-400);
+  outline-offset: 2px;
+}
+
+.btn--block {
+  width: 100%;
+}
+
+.btn--gold {
+  background: var(--bg-gold-grad);
+  color: var(--color-green-950);
+  border-color: var(--color-gold-600);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn--green {
+  background: var(--bg-green-grad);
+  color: var(--color-cream-50);
+  border-color: var(--color-gold-500);
+  box-shadow: var(--shadow-card);
+}
+
+.btn--whatsapp {
+  background: linear-gradient(180deg, #22AE52 0%, var(--color-whatsapp-dark) 100%);
+  color: #FFFFFF;
+  border-color: #136B30;
+  box-shadow: 0 4px 12px rgba(22, 125, 57, 0.28);
+}
+
+.btn--outline {
+  background: transparent;
+  color: var(--color-green-900);
+  border-color: var(--color-gold-500);
+}
+
+.btn--danger-outline {
+  background: var(--color-cream-50);
+  color: var(--color-danger);
+  border-color: rgba(200, 40, 40, 0.45);
+}
+
+/* ==========================================================================
+   Dietary Indicators (Veg / Non-Veg / Egg), Price Pill, Stepper
+   ========================================================================== */
+.diet-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+  border: 1.5px solid currentColor;
+  flex-shrink: 0;
+}
+
+.diet-mark::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.diet-mark--veg { color: var(--color-veg); }
+.diet-mark--nonveg { color: var(--color-nonveg); }
+.diet-mark--egg { color: var(--color-egg); }
+
+.price-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(201, 162, 75, 0.16);
+  border: 1px solid var(--color-gold-500);
+  color: var(--color-green-900);
+  font-weight: 700;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+.qty-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid var(--color-gold-500);
+  border-radius: var(--radius-pill);
+  background: var(--color-cream-50);
+  overflow: hidden;
+}
+
+.qty-stepper-btn {
+  min-width: 36px;
+  min-height: 36px;
+  border: none;
+  background: transparent;
+  color: var(--color-green-900);
+  font-weight: 700;
+  font-size: 1.05rem;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-stepper-btn:hover {
+  background: rgba(201, 162, 75, 0.18);
+}
+
+.qty-stepper-val {
+  min-width: 26px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* ==========================================================================
+   Sticky Bottom Bar, Toast, Bottom Sheet, Skeleton, Empty State, Mosque Skyline
+   ========================================================================== */
+.sticky-bottom-bar {
+  position: sticky;
+  bottom: 0;
+  z-index: var(--z-sticky);
+  background: linear-gradient(180deg, var(--color-green-800) 0%, var(--color-green-950) 100%);
+  color: var(--color-text-light);
+  border-top: 1.5px solid var(--color-gold-500);
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  box-shadow: var(--shadow-sticky);
+}
+
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%) translateY(16px);
+  z-index: var(--z-toast);
+  max-width: calc(var(--app-max-width) - 32px);
+  width: max-content;
+  padding: 10px 18px;
+  border-radius: var(--radius-pill);
+  background: var(--color-green-900);
+  color: var(--color-gold-300);
+  border: 1.5px solid var(--color-gold-500);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  font-size: 0.88rem;
+  font-weight: 500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.bottom-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 18, 12, 0.65);
+  z-index: var(--z-sheet);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast);
+}
+
+.bottom-sheet-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.bottom-sheet {
+  width: 100%;
+  max-width: var(--app-max-width);
+  background: var(--color-cream-100);
+  border-top: 2px solid var(--color-gold-500);
+  border-top-left-radius: var(--radius-lg);
+  border-top-right-radius: var(--radius-lg);
+  padding: 14px 18px calc(20px + env(safe-area-inset-bottom));
+  transform: translateY(100%);
+  transition: transform var(--transition-fast);
+}
+
+.bottom-sheet-backdrop.open .bottom-sheet {
+  transform: translateY(0);
+}
+
+.bottom-sheet-handle {
+  width: 42px;
+  height: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--color-gold-500);
+  margin: 0 auto 14px;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, rgba(201, 162, 75, 0.14) 25%, rgba(201, 162, 75, 0.28) 50%, rgba(201, 162, 75, 0.14) 75%);
+  background-size: 200% 100%;
+  animation: skeletonShimmer 1.3s infinite linear;
+  border-radius: var(--radius-sm);
+}
+
+@keyframes skeletonShimmer {
+  from { background-position: 200% 0; }
+  to { background-position: -200% 0; }
+}
+
+.empty-state {
+  text-align: center;
+  padding: 32px 18px;
+  color: var(--color-text-muted);
+}
+
+.empty-state-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--color-green-900);
+  margin: 8px 0 4px;
+}
+
+.mosque-skyline {
+  width: 100%;
+  display: block;
+  color: var(--color-green-900);
+  pointer-events: none;
+  user-select: none;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2419">
+  <meta name="description" content="My Order List — show to waiter or send on WhatsApp at New Sitara Restaurant & Caterers.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>My Order List — New Sitara Restaurant &amp; Caterers</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/order-list.css">
+</head>
+<body>
+  <a class="skip-link" href="#orderListContainer">Skip to order list</a>
+
+  <div class="app-shell">
+    <main class="app-main order-main" id="orderListContainer">
+      <div class="gold-card"><div class="skeleton" style="height:68px;"></div></div>
+    </main>
+  </div>
+
+  <script type="module" src="./js/pages/order-list.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2419">
+  <meta name="description" content="Browse Veg, Non-Veg, Egg, Biryani, Roti, Thali & Chinese dishes at New Sitara Restaurant & Caterers.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Menu — New Sitara Restaurant &amp; Caterers</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/menu.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to menu</a>
+
+  <div class="app-shell">
+    <main class="app-main menu-main" id="mainContent">
+      <!-- Search Bar -->
+      <div class="menu-search-wrap">
+        <svg class="menu-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          type="search"
+          id="menuSearchInput"
+          class="menu-search-input"
+          placeholder="Search for dishes..."
+          data-i18n-placeholder="menu.searchPlaceholder"
+          autocomplete="off"
+          aria-label="Search for dishes"
+        />
+        <button type="button" id="menuSearchClear" class="menu-search-clear hidden" aria-label="Clear search">×</button>
+      </div>
+
+      <!-- Dietary Filter Chips -->
+      <div class="diet-filter-row" role="group" aria-label="Dietary filter">
+        <button type="button" class="diet-chip active" data-diet="all" data-i18n="common.all">All</button>
+        <button type="button" class="diet-chip" data-diet="veg">
+          <span class="diet-mark diet-mark--veg" aria-hidden="true"></span>
+          <span data-i18n="common.veg">Veg</span>
+        </button>
+        <button type="button" class="diet-chip" data-diet="nonveg">
+          <span class="diet-mark diet-mark--nonveg" aria-hidden="true"></span>
+          <span data-i18n="common.nonveg">Non-Veg</span>
+        </button>
+        <button type="button" class="diet-chip" data-diet="egg">
+          <span class="diet-mark diet-mark--egg" aria-hidden="true"></span>
+          <span data-i18n="common.egg">Egg</span>
+        </button>
+      </div>
+
+      <!-- Sticky Category Chips -->
+      <nav class="cat-nav-sticky" aria-label="Menu categories">
+        <div class="cat-nav-scroll" id="catNavScroll"></div>
+      </nav>
+
+      <!-- Categories & Dish Cards -->
+      <div id="menuCategoriesContainer">
+        <div class="gold-card" style="margin-bottom:10px;"><div class="skeleton" style="height:68px;"></div></div>
+        <div class="gold-card" style="margin-bottom:10px;"><div class="skeleton" style="height:68px;"></div></div>
+        <div class="gold-card" style="margin-bottom:10px;"><div class="skeleton" style="height:68px;"></div></div>
+      </div>
+    </main>
+
+    <!-- Sticky Bottom Order List Bar -->
+    <div class="sticky-bottom-bar order-sticky-bar hidden" id="orderStickyBar">
+      <a class="order-sticky-cta" href="./order-list.html">
+        <span id="orderStickySummary">View Order List</span>
+        <span class="order-sticky-pill">View →</span>
+      </a>
+    </div>
+  </div>
+
+  <script type="module" src="./js/pages/menu.js"></script>
+</body>
+</html>

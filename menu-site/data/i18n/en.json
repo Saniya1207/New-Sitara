@@ -1,0 +1,102 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "orderList": "My Order List",
+    "language": "Language",
+    "about": "About Us",
+    "contact": "Contact Us",
+    "terms": "Terms & Policies",
+    "chatWhatsapp": "Chat on WhatsApp",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu"
+  },
+  "common": {
+    "table": "Table",
+    "half": "Half",
+    "full": "Full",
+    "veg": "Veg",
+    "nonveg": "Non-Veg",
+    "egg": "Egg",
+    "all": "All",
+    "popular": "Popular",
+    "soldOut": "Sold Out",
+    "todaySpecial": "Today's Special",
+    "loading": "Loading...",
+    "offlineNotice": "Showing offline menu",
+    "retry": "Retry"
+  },
+  "home": {
+    "heroTitle": "Delicious Food Awaits!",
+    "exploreMenu": "Explore Menu",
+    "ourCategories": "Our Categories",
+    "viewAllCategories": "View all categories",
+    "chatWhatsapp": "Chat on WhatsApp"
+  },
+  "menu": {
+    "searchPlaceholder": "Search for dishes...",
+    "noResults": "No dishes match your search.",
+    "resetFilters": "Show All Dishes",
+    "addedToast": "Added to My Order List",
+    "quantity": "Quantity",
+    "viewOrderList": "View Order List",
+    "view": "View"
+  },
+  "dish": {
+    "description": "Description",
+    "availableIn": "Available in:",
+    "selectSize": "Select Portion",
+    "addToOrder": "Add to Order",
+    "noDescription": "Prepared fresh with authentic spices and quality ingredients.",
+    "currentlyUnavailable": "Currently unavailable",
+    "notFoundTitle": "Dish not found",
+    "notFoundDesc": "This dish may have been removed or the link is invalid."
+  },
+  "order": {
+    "title": "My Order List",
+    "estimatedTotal": "Estimated Total",
+    "showWaiter": "Show to Waiter",
+    "sendWhatsapp": "Send on WhatsApp",
+    "clearList": "Clear List",
+    "clearConfirmTitle": "Clear Order List?",
+    "clearConfirmDesc": "This will remove all items from your list.",
+    "keepList": "Keep List",
+    "yesClear": "Yes, Clear",
+    "clearedToast": "Order list cleared",
+    "removedToast": "Item removed",
+    "close": "Close",
+    "emptyTitle": "Your order list is empty",
+    "emptyDesc": "Tap + on any dish in the menu to add items for your waiter or WhatsApp.",
+    "browseMenu": "Browse Menu",
+    "viewOnlyTitle": "View-Only Menu",
+    "viewOnlyDesc": "Order list helper is currently turned off.",
+    "thanksFooter": "Thank you for dining with us!"
+  },
+  "language": {
+    "title": "Select Language",
+    "subtitle": "Choose your preferred language",
+    "confirm": "Confirm",
+    "skip": "Skip for now →"
+  },
+  "about": {
+    "title": "About Us",
+    "lead": "A place where taste meets warmth. Serving delicious food with love and care.",
+    "pillar1": "Quality Food",
+    "pillar2": "Hygienic Kitchen",
+    "pillar3": "Friendly Service",
+    "thanks": "Thank you for being with us!"
+  },
+  "contact": {
+    "title": "Contact Us",
+    "followUs": "Follow Us",
+    "timingsPlaceholder": "Open Daily • Timings coming soon",
+    "addressPlaceholder": "Nallasopara, Mumbai"
+  },
+  "terms": {
+    "title": "Terms & Us",
+    "termsTitle": "Terms & Conditions",
+    "privacyTitle": "Privacy Policy",
+    "refundTitle": "Refund & Cancellation Policy",
+    "foodSafetyTitle": "Food Safety Guidelines"
+  }
+}

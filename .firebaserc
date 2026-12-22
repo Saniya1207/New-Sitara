@@ -1,0 +1,18 @@
+{
+  "projects": {
+    "default": "new-sitara-e2669"
+  },
+  "targets": {
+    "new-sitara-e2669": {
+      "hosting": {
+        "admin": [
+          "new-sitara-e2669"
+        ],
+        "menu": [
+          "new-sitara-menu"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

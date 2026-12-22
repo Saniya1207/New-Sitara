@@ -1,0 +1,47 @@
+/* New Sitara Khata PWA — Theme Variables & Typography
+ * Single source of truth for colours and fonts (PRD §12, TRD §14)
+ */
+@import url("../fonts/fonts.css");
+
+:root {
+  --bg: #1A1714;
+  --card: #2B2722;
+  --card-elevated: #332E28;
+  --line: #6C502C;
+  --line-soft: rgba(108, 80, 44, 0.45);
+  --gold: #D9AE4F;
+  --gold-light: #F6E2A0;
+  --gold-deep: #BC8136;
+  --text: #F4E9D0;
+  --text-muted: #B8A98E;
+  --good: #7BC47F;
+  --bad: #E07A6A;
+  --warn: #E6B85C;
+
+  --font-script: "Playball", cursive;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --sidebar-w: 240px;
+  --sidebar-tablet-w: 72px;
+  --topbar-h: 64px;
+  --touch-min: 44px;
+
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-gold: 0 4px 16px rgba(217, 174, 79, 0.18);
+  --gold-gradient: linear-gradient(135deg, #F6E2A0 0%, #D9AE4F 48%, #BC8136 100%);
+  --wood-bg:
+    radial-gradient(ellipse at top, rgba(217, 174, 79, 0.08) 0%, transparent 55%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.012) 0px,
+      rgba(255, 255, 255, 0.012) 2px,
+      transparent 2px,
+      transparent 10px
+    ),
+    #1A1714;
+}

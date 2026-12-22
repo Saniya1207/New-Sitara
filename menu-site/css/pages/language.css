@@ -1,0 +1,124 @@
+/* ==========================================================================
+   Page 5: Language Select (language.css)
+   ========================================================================== */
+
+.lang-main {
+  padding: 28px 20px 36px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.lang-title {
+  margin: 10px 0 4px;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--color-green-950);
+  text-align: center;
+}
+
+.lang-subtitle {
+  margin: 0 0 24px;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.lang-options {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.lang-card {
+  width: 100%;
+  min-height: 74px;
+  padding: 14px 18px;
+  border-radius: var(--radius-md);
+  border: 1.5px solid rgba(201, 162, 75, 0.55);
+  background: var(--color-cream-50);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  cursor: pointer;
+  text-align: left;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+}
+
+.lang-card:active {
+  transform: scale(0.99);
+}
+
+.lang-card.selected {
+  border-color: var(--color-gold-600);
+  border-width: 2px;
+  background: linear-gradient(135deg, #FFFDF7 0%, #FBF0D1 100%);
+  box-shadow: var(--shadow-gold);
+}
+
+.lang-card-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.lang-flag {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 1px solid rgba(201, 162, 75, 0.55);
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.lang-name {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--color-green-950);
+}
+
+.lang-check {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-gold-grad);
+  color: var(--color-green-950);
+  border: 1px solid var(--color-gold-600);
+  opacity: 0;
+  transform: scale(0.8);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+
+.lang-card.selected .lang-check {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.lang-confirm-btn {
+  font-size: 1.02rem;
+  padding: 13px 24px;
+}
+
+.lang-skip-link {
+  margin-top: 14px;
+  min-height: var(--tap-min);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 16px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

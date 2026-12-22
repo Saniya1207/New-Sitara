@@ -1,0 +1,371 @@
+/* ==========================================================================
+   Page 1: Home / Landing (home.css)
+   ========================================================================== */
+
+/* Seamless hero app bar over dark green background (hide duplicate center brand) */
+.app-shell--home .app-bar {
+  background: transparent;
+  border-bottom: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding-bottom: 4px;
+}
+
+.app-shell--home .app-bar-brand {
+  display: none;
+}
+
+/* Decorative corner botanical/gold flourishes on hero */
+.home-hero {
+  position: relative;
+  text-align: center;
+  padding: 4px 16px 12px;
+}
+
+.hero-flourish {
+  position: absolute;
+  top: -10px;
+  width: 72px;
+  height: 72px;
+  color: var(--color-gold-500);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.hero-flourish--left { left: 0; }
+.hero-flourish--right { right: 0; transform: scaleX(-1); }
+
+/* Hero Animated New Sitara Logo Emblem (2s royal entrance) */
+.hero-logo-stage {
+  position: relative;
+  margin: 10px auto 12px;
+  width: 100%;
+  max-width: 332px;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-logo-ring {
+  position: absolute;
+  inset: -4px;
+  border-radius: 26px;
+  background: radial-gradient(circle at 50% 45%, rgba(237, 213, 141, 0.34) 0%, rgba(201, 162, 75, 0.08) 55%, transparent 75%);
+  animation: heroAuraPulse 2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  pointer-events: none;
+}
+
+.hero-logo-card {
+  position: relative;
+  width: 100%;
+  padding: 18px 14px 16px;
+  border-radius: 22px;
+  background: radial-gradient(circle at 50% 28%, #153E2C 0%, #0B2419 65%, #071911 100%);
+  border: 1.5px solid rgba(201, 162, 75, 0.8);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.5),
+    inset 0 0 24px rgba(201, 162, 75, 0.12);
+  overflow: hidden;
+  animation: heroLogoEntrance 2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-logo-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.45));
+}
+
+.hero-star-crest {
+  transform-origin: 180px 28px;
+  animation: heroStarReveal 2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-arc-main,
+.hero-arc-sub {
+  stroke-dasharray: 220;
+  stroke-dashoffset: 0;
+  animation: heroArcDraw 2s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-logo-shimmer {
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 75%;
+  height: 100%;
+  background: linear-gradient(105deg, transparent 20%, rgba(250, 240, 195, 0.22) 50%, transparent 80%);
+  animation: heroShimmerSweep 2s ease-in-out both;
+  pointer-events: none;
+}
+
+@keyframes heroLogoEntrance {
+  0% {
+    opacity: 0;
+    transform: scale(0.84) translateY(14px);
+  }
+  55% {
+    opacity: 1;
+    transform: scale(1.02) translateY(0);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes heroStarReveal {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-28deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.1) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes heroArcDraw {
+  0% {
+    stroke-dashoffset: 220;
+    opacity: 0;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+}
+
+@keyframes heroAuraPulse {
+  0% {
+    opacity: 0;
+    transform: scale(0.75);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+}
+
+@keyframes heroShimmerSweep {
+  0%, 25% {
+    left: -120%;
+  }
+  100% {
+    left: 140%;
+  }
+}
+
+/* Hero Copy & CTA */
+.hero-headline {
+  margin: 4px 0 2px;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 700;
+  font-size: 1.9rem;
+  line-height: 1.12;
+  color: var(--color-gold-300);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+}
+
+.hero-tagline {
+  margin: 0 0 14px;
+  font-family: var(--font-script);
+  font-size: 1.35rem;
+  color: var(--color-cream-100);
+  letter-spacing: 0.02em;
+}
+
+.hero-cta {
+  min-width: 210px;
+  padding: 12px 26px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+/* Today's Special Ribbon (Wed / Fri / Sun IST) */
+.special-ribbon {
+  margin: 14px 0 4px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, rgba(201, 162, 75, 0.16) 0%, rgba(201, 162, 75, 0.28) 50%, rgba(201, 162, 75, 0.16) 100%);
+  border: 1px solid var(--color-gold-500);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--color-gold-300);
+  text-align: center;
+}
+
+.special-ribbon strong {
+  color: var(--color-cream-50);
+  font-weight: 600;
+}
+
+/* Our Categories 3x2 Grid */
+.categories-section {
+  padding: 4px 16px 14px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.cat-tile {
+  display: flex;
+  flex-direction: column;
+  background: rgba(11, 36, 25, 0.88);
+  border: 1.5px solid rgba(201, 162, 75, 0.72);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  min-height: 104px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cat-tile:hover,
+.cat-tile:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--color-gold-300);
+  outline: none;
+}
+
+.cat-tile-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(145deg, #174632 0%, #091E15 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.cat-tile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.cat-tile-emoji {
+  font-size: 1.75rem;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+}
+
+.cat-tile-label {
+  padding: 6px 4px;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--color-cream-100);
+  text-align: center;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.view-all-tile {
+  margin-top: 10px;
+  width: 100%;
+  min-height: var(--tap-min);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: var(--radius-sm);
+  border: 1px dashed rgba(201, 162, 75, 0.75);
+  background: rgba(201, 162, 75, 0.1);
+  color: var(--color-gold-300);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.view-all-tile:hover,
+.view-all-tile:focus-visible {
+  background: rgba(201, 162, 75, 0.2);
+  outline: none;
+}
+
+/* Bottom Strip */
+.home-footer-strip {
+  margin-top: auto;
+  padding: 12px 16px calc(14px + env(safe-area-inset-bottom));
+  border-top: 1px solid rgba(201, 162, 75, 0.35);
+  background: rgba(7, 25, 17, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.82rem;
+}
+
+.home-wa-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: var(--tap-min);
+  color: var(--color-cream-100);
+  font-weight: 500;
+}
+
+.home-wa-icon {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--color-whatsapp);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.home-footer-divider {
+  width: 1px;
+  height: 22px;
+  background: rgba(201, 162, 75, 0.45);
+}
+
+.home-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--color-gold-300);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* Floating Order List Button */
+.floating-order-btn {
+  position: fixed;
+  right: max(16px, calc(50% - 200px));
+  bottom: 72px;
+  z-index: var(--z-sticky);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: var(--tap-min);
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--bg-gold-grad);
+  color: var(--color-green-950);
+  border: 1.5px solid var(--color-gold-300);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  font-weight: 700;
+  font-size: 0.86rem;
+}

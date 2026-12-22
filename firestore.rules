@@ -1,0 +1,139 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Replace PUT_ADMIN_UID_HERE with the admin's UID from Firebase Authentication > Users
+    function isAdmin() {
+      return request.auth != null && request.auth.uid == 'hCCUB60XX9h5HicRkirhdzd7Xlt1';
+    }
+
+    // A month is open unless monthClosures/{m} exists with locked == true
+    function monthOpen(m) {
+      let p = /databases/$(database)/documents/monthClosures/$(m);
+      return !exists(p) || get(p).data.locked == false;
+    }
+
+    function createOk() {
+      return isAdmin() && monthOpen(request.resource.data.monthKey);
+    }
+
+    function updateOk() {
+      return isAdmin()
+        && monthOpen(resource.data.monthKey)
+        && monthOpen(request.resource.data.monthKey);
+    }
+
+    function money(v) {
+      return v is int && v >= 0;
+    }
+
+    function amountOk() {
+      return money(request.resource.data.amount);
+    }
+
+    function expenseOk() {
+      return money(request.resource.data.amount)
+        && money(request.resource.data.paidAtEntry)
+        && request.resource.data.paidAtEntry <= request.resource.data.amount;
+    }
+
+    // ---- Month-scoped records (locked after Close Month) ----
+    match /expenses/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && expenseOk();
+      allow update: if updateOk() && expenseOk();
+      allow delete: if false;
+    }
+
+    match /dailySales/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && money(request.resource.data.totalSale);
+      allow update: if updateOk() && money(request.resource.data.totalSale);
+      allow delete: if false;
+    }
+
+    match /creditSales/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && amountOk();
+      allow update: if updateOk() && amountOk();
+      allow delete: if false;
+    }
+
+    match /partyPayments/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && amountOk();
+      allow update: if updateOk() && amountOk();
+      allow delete: if false;
+    }
+
+    match /salaryEntries/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && amountOk();
+      allow update: if updateOk() && amountOk();
+      allow delete: if false;
+    }
+
+    match /fixedCosts/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk() && amountOk();
+      allow update: if updateOk() && amountOk();
+      allow delete: if false;
+    }
+
+    match /dailySummaries/{id} {
+      allow read: if isAdmin();
+      allow create: if createOk();
+      allow update: if updateOk();
+      allow delete: if false;
+    }
+
+    // ---- Month closures: can be closed or reopened, never deleted ----
+    match /monthClosures/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ---- Audit log: append-only ----
+    match /auditLog/{id} {
+      allow read, create: if isAdmin();
+      allow update, delete: if false;
+    }
+
+    // ---- Settings & master lists (explicitly matched, no wildcard) ----
+    match /settings/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /items/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /categories/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /parties/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /staff/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    match /fixedCostTypes/{id} {
+      allow read, create, update: if isAdmin();
+      allow delete: if false;
+    }
+
+    // ---- Public Customer QR Menu (read-only for public, admin-only write) ----
+    match /menu/{doc} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+  }
+}

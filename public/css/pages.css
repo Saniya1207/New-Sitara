@@ -1,0 +1,150 @@
+/* Page-specific styles for all 16 screens */
+
+/* 1. Login */
+.login-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 28px;
+}
+
+/* 3. Add Expenses */
+.expense-grid-row {
+  display: grid;
+  grid-template-columns: 2.2fr 0.8fr 0.9fr 1.4fr 1.2fr 1.1fr 1.1fr auto;
+  gap: 8px;
+  align-items: end;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+@media (max-width: 1023px) {
+  .expense-grid-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+    background: #201C18;
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-sm);
+    margin-bottom: 10px;
+  }
+  .expense-grid-row .col-span-2 {
+    grid-column: span 2;
+  }
+}
+.sticky-total-bar {
+  position: sticky;
+  bottom: 0;
+  background: #14110E;
+  border-top: 1px solid var(--gold);
+  padding: 12px 16px;
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  border-radius: 0 0 var(--radius-md) var(--radius-md);
+}
+
+/* Item Picker dropdown */
+.item-picker-wrap {
+  position: relative;
+}
+.item-picker-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 45;
+  background: #1A1714;
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-sm);
+  max-height: 240px;
+  overflow-y: auto;
+  box-shadow: var(--shadow-card);
+  margin-top: 4px;
+}
+.item-picker-option {
+  width: 100%;
+  text-align: left;
+  padding: 10px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--line-soft);
+}
+.item-picker-option:hover {
+  background: rgba(217, 174, 79, 0.14);
+}
+
+/* 4. Add Sales */
+.sales-mode-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+@media (max-width: 767px) {
+  .sales-mode-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 5. Day Detail Calendar */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+.calendar-head {
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  padding: 6px 0;
+}
+.calendar-day {
+  min-height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line-soft);
+  background: #1E1A16;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.86rem;
+  position: relative;
+}
+.calendar-day.active {
+  border-color: var(--gold);
+  background: rgba(217, 174, 79, 0.18);
+  color: var(--gold-light);
+  font-weight: 700;
+}
+.calendar-day.has-data::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--good);
+  margin-top: 2px;
+}
+.calendar-day.missing::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--bad);
+  margin-top: 2px;
+}
+
+/* Charts container */
+.chart-box {
+  position: relative;
+  height: 260px;
+  width: 100%;
+}

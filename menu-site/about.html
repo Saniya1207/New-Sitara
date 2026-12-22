@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2419">
+  <meta name="description" content="About New Sitara Restaurant & Caterers, Nallasopara, Mumbai.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>About Us — New Sitara Restaurant &amp; Caterers</title>
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icons/favicon.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Sans+Devanagari:wght@400;600;700&family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/theme.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/pages/about.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <div class="app-shell">
+    <main class="about-main" id="mainContent">
+      <div class="about-hero-media">
+        <img
+          id="aboutHeroImg"
+          class="about-hero-img"
+          src="./img/about.webp"
+          alt="Dining hall at New Sitara Restaurant & Caterers"
+        />
+        <div id="aboutHeroFallback" class="about-hero-fallback hidden">
+          <span class="about-hero-emoji" aria-hidden="true">🕌</span>
+          <span class="about-hero-caption">New Sitara Restaurant &amp; Caterers</span>
+        </div>
+      </div>
+
+      <section class="about-sheet" id="aboutSheet">
+        <h1 class="about-brand-title">New Sitara</h1>
+        <p class="about-brand-subtitle">Restaurant &amp; Caterers</p>
+
+        <p class="about-lead" id="aboutLead" data-i18n="about.lead">
+          A place where taste meets warmth. Serving delicious food with love and care.
+        </p>
+
+        <ul class="about-pillars">
+          <li class="about-pillar">
+            <span class="about-diamond" aria-hidden="true">◆</span>
+            <span data-i18n="about.pillar1">Quality Food</span>
+          </li>
+          <li class="about-pillar">
+            <span class="about-diamond" aria-hidden="true">◆</span>
+            <span data-i18n="about.pillar2">Hygienic Kitchen</span>
+          </li>
+          <li class="about-pillar">
+            <span class="about-diamond" aria-hidden="true">◆</span>
+            <span data-i18n="about.pillar3">Friendly Service</span>
+          </li>
+        </ul>
+
+        <p class="about-thanks" data-i18n="about.thanks">Thank you for being with us!</p>
+      </section>
+    </main>
+  </div>
+
+  <script type="module" src="./js/pages/about.js"></script>
+</body>
+</html>

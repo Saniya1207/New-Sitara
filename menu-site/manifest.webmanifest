@@ -1,0 +1,29 @@
+{
+  "name": "New Sitara Restaurant & Hotel — Digital Menu",
+  "short_name": "New Sitara Menu",
+  "description": "Scan & view the live digital menu of New Sitara Restaurant & Hotel, Nallasopara, Mumbai. Veg, Non-Veg, Egg, Biryani, Thali & Chinese.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#16181D",
+  "background_color": "#16181D",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
