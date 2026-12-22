@@ -2,7 +2,7 @@
  * Service Worker for New Sitara Customer QR Menu.
  * Scoped strictly to /menu-site/ (./); never touches khata/admin code.
  */
-const CACHE_NAME = 'ns-menu-v25';
+const CACHE_NAME = 'ns-menu-v26';
 
 const PRECACHE_URLS = [
   './',

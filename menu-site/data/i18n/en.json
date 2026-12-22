@@ -40,7 +40,8 @@
     "addedToast": "Added to My Order List",
     "quantity": "Quantity",
     "viewOrderList": "View Order List",
-    "view": "View"
+    "view": "View",
+    "popularTitle": "Popular Dishes"
   },
   "dish": {
     "description": "Description",

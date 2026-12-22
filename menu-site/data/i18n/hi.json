@@ -40,7 +40,8 @@
     "addedToast": "ऑर्डर लिस्ट में जोड़ा गया",
     "quantity": "मात्रा",
     "viewOrderList": "ऑर्डर लिस्ट देखें",
-    "view": "देखें"
+    "view": "देखें",
+    "popularTitle": "लोकप्रिय व्यंजन"
   },
   "dish": {
     "description": "विवरण",

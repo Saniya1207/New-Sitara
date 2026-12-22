@@ -26,6 +26,7 @@ const CATEGORY_ICONS = {
   grills: '🔥',
   momos: '🥟',
   desserts: '🍮',
+  popular: '⭐',
 };
 
 let menuData = null;
@@ -135,7 +136,7 @@ function buildCategorySectionHtml(cat) {
     <section class="menu-category-section" id="${escapeHtml(cat.id)}" data-cat-section="${escapeHtml(cat.id)}">
       <h2 class="section-heading">${icon} ${escapeHtml(label)}</h2>
       <div class="menu-category-list">
-        ${cat.filteredItems.map((item) => renderDishCard(item, cat.id)).join('')}
+        ${cat.filteredItems.map((item) => renderDishCard(item, item._catId || cat.id)).join('')}
       </div>
     </section>
   `;
@@ -255,6 +256,32 @@ function renderMenu() {
       return { ...cat, filteredItems: items };
     })
     .filter((cat) => cat.filteredItems.length > 0);
+
+  // Build virtual "Popular Dishes" section at the very top from items marked popular:true by admin
+  const popularItems = [];
+  for (const cat of sortedCats) {
+    for (const item of cat.items || []) {
+      if (!item.popular) continue;
+      if (dietFilter !== 'all' && item.type !== dietFilter) continue;
+      if (normQuery) {
+        const hiName = getDishName(item);
+        const itemNorm = normalizeSearch(`${item.name} ${item.description || ''}`);
+        const catNorm = normalizeSearch(cat.name);
+        if (!itemNorm.includes(normQuery) && !catNorm.includes(normQuery) && !hiName.includes(searchQuery.trim())) {
+          continue;
+        }
+      }
+      popularItems.push({ ...item, _catId: cat.id });
+    }
+  }
+  if (popularItems.length > 0) {
+    currentCategories.unshift({
+      id: 'popular',
+      name: 'Popular Dishes',
+      name_hi: 'लोकप्रिय व्यंजन',
+      filteredItems: popularItems,
+    });
+  }
 
   renderCategoryChips(currentCategories);
   renderedCount = 0;
